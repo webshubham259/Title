@@ -1,0 +1,233 @@
+{
+  "id": "442",
+  "slug": "how-to-pick-which-monitor-title-uses",
+  "title": "How to Pick Which Monitor Title Uses",
+  "excerpt": "Choose which display the Title shelf lives on, what happens when you dock or unplug a monitor, and which edge to use on dual and ultrawide setups.",
+  "description": "How to pick which monitor Title uses, what happens when a display disconnects, and the best edge to use on dual and ultrawide setups.",
+  "keywords": "Title multi monitor, Title display screen, Title second monitor, clipboard shelf multiple monitors, Title docking station",
+  "category": "Title Guides",
+  "cluster": "C14 Title How-To",
+  "coverImage": "/assets/blog-images/how-to-pick-which-monitor-title-uses.webp",
+  "image": "/assets/blog-images/how-to-pick-which-monitor-title-uses.webp",
+  "imageAlt": "How to Pick Which Monitor Title Uses \u2014 Title Guide",
+  "imageCredit": "Title Desk Collection",
+  "date": "Aug 21, 2026",
+  "updated": "Nov 21, 2026",
+  "readTime": "6 min read",
+  "related": [
+    "clipboard-tools-on-multi-monitor-windows-setups",
+    "left-edge-vs-right-edge-handedness-and-taskbars",
+    "title-settings-map-behaviour-position-appearance"
+  ],
+  "author": {
+    "slug": "deepender-yadav",
+    "name": "Shubham Jangra",
+    "role": "Creator & Developer",
+    "bio": "Shubham Jangra created Title and builds and tests it, from the edge-hover shelf to each release. A B.Tech Computer Science Engineering student, Shubham Jangra writes the Title guides, comparisons and developer posts, and checks product details against the app's source code.",
+    "github": "https://github.com/webshubham259",
+    "linkedin": "https://www.linkedin.com/in/webshubham259/",
+    "avatar": "/assets/authors/deepender-yadav.webp"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "To choose which monitor Title uses, right-click its tray icon, select **Settings**, open the **Position** tab and pick a screen under **Display Screen**. You can also right-click the tray icon and choose a monitor from the **Display** menu. The shelf attaches to one display at a time, starts on your primary display, remembers your choice after a restart, and moves back to the primary display if the chosen one is disconnected."
+    },
+    {
+      "type": "heading",
+      "text": "Pick the monitor in Settings"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Right-click the Title icon in the system tray and select **Settings**.",
+        "Open the **Position** tab.",
+        "Under **Display Screen**, select the monitor you want.",
+        "Move the pointer to the shelf's edge on that monitor, or press **Alt+C**, to check it."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "To pick from the tray instead, right-click the tray icon, point to **Display** and select a monitor."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you're not sure which screen is which, open **Settings > System > Display** in Windows and select **Identify** to show each display's number."
+    },
+    {
+      "type": "heading",
+      "text": "Which monitor and which edge?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Put the shelf on the screen where you do most of your work, which isn't always the primary display. Then choose an edge you can reach without crossing it all day."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Setup",
+        "Monitor to use",
+        "Edge to try first",
+        "Avoid"
+      ],
+      "rows": [
+        [
+          "Two monitors side by side",
+          "The one you work on",
+          "The outer edge of that monitor",
+          "The inner edge, where the two screens meet"
+        ],
+        [
+          "Laptop plus external monitor",
+          "The external monitor while docked",
+          "The outer edge nearest your mouse hand",
+          "The laptop screen if it's closed or off to the side"
+        ],
+        [
+          "One ultrawide monitor",
+          "That monitor",
+          "The end you sit closest to",
+          "Swapping sides every few days"
+        ],
+        [
+          "Portrait screen plus landscape screen",
+          "The landscape working screen",
+          "Its outer edge",
+          "The edge that touches the portrait screen"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Change the edge under **Edge Placement** on the same tab; [how to move Title to the right or top edge](/blog/how-to-move-the-title-shelf-to-the-right-edge) has the steps."
+    },
+    {
+      "type": "heading3",
+      "text": "Why the inner edge is risky"
+    },
+    {
+      "type": "paragraph",
+      "text": "Where two monitors meet, the pointer crosses the shared edge every time you move between screens. An outer edge never gets crossed at all, so it's the calmer choice. [Left edge or right edge for a clipboard shelf?](/blog/left-edge-vs-right-edge-handedness-and-taskbars) covers handedness and taskbar position."
+    },
+    {
+      "type": "heading3",
+      "text": "Ultrawide monitors"
+    },
+    {
+      "type": "paragraph",
+      "text": "On a very wide screen, a panel in the middle is a long reach from either side. Put the shelf on the end you sit closest to and keep it there. [Clipboard popups on ultrawide screens](/blog/ultrawide-screens-and-modal-clipboard-popups) compares how different clipboard tools handle wide displays."
+    },
+    {
+      "type": "heading",
+      "text": "What happens when you dock, undock or rearrange"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Restarts:** your choice is kept. Title recognises the display by its working area (position and size) and, failing that, by its scale setting.",
+        "**Unplugging the chosen monitor:** after two checks in a row that can't find it, the shelf moves to your primary display, so it's never stranded on a screen that isn't there.",
+        "**Plugging it back in:** open **Display Screen** and confirm the monitor is selected. If the shelf stayed on the primary display, select the monitor again.",
+        "**Changing resolution, scale or arrangement:** because the match is based on the display's working area and scale, a big change can make Title treat it as a different screen. Re-select the monitor if the shelf turns up somewhere unexpected."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Windows moves other app windows around in the same situations; [why app windows move when you unplug a monitor](/blog/display-disconnects-that-reset-window-positions) explains Windows' side of it."
+    },
+    {
+      "type": "heading",
+      "text": "Troubleshooting"
+    },
+    {
+      "type": "heading3",
+      "text": "The shelf opens on the wrong monitor"
+    },
+    {
+      "type": "paragraph",
+      "text": "Open **Display Screen** and select the right one. If two monitors look identical in the list, use **Identify** in Windows display settings to match numbers to screens."
+    },
+    {
+      "type": "heading3",
+      "text": "The shelf doesn't open on the chosen monitor"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Push the pointer fully against the edge set under **Edge Placement** on that monitor.",
+        "Make sure **Hover Activation** is on (Behaviour tab).",
+        "Close any fullscreen game or video; **Fullscreen Protection** pauses hover while one is running.",
+        "Press **Alt+C**. If the shelf opens, adjust the trigger with [the hover tuning settings](/blog/how-to-tune-hover-sensitivity-in-title)."
+      ]
+    },
+    {
+      "type": "heading3",
+      "text": "It looks blurry on one screen"
+    },
+    {
+      "type": "paragraph",
+      "text": "If the shelf looks soft on a monitor that uses a different scale setting from the others, [why overlays look blurry on a second monitor](/blog/dpi-mixing-blurry-overlays-on-a-secondary-screen) covers the causes and fixes."
+    },
+    {
+      "type": "heading",
+      "text": "FAQ"
+    },
+    {
+      "type": "heading3",
+      "text": "Can Title show a shelf on every monitor?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. The shelf attaches to one display at a time. Choose the one you work on most, and use **Alt+C** when you're on another screen."
+    },
+    {
+      "type": "heading3",
+      "text": "Does Alt+C open the shelf on the monitor I'm using?"
+    },
+    {
+      "type": "paragraph",
+      "text": "It opens the shelf on the display chosen under **Display Screen**, wherever your pointer is."
+    },
+    {
+      "type": "heading3",
+      "text": "Where does Title start on a new PC?"
+    },
+    {
+      "type": "paragraph",
+      "text": "On the left edge of the primary display. Change **Display Screen** and **Edge Placement** on the Position tab to move it. [Title settings explained](/blog/title-settings-map-behaviour-position-appearance) lists every Position setting."
+    },
+    {
+      "type": "paragraph",
+      "text": "For general advice on clipboard tools across several screens, not just Title, see [how to run a clipboard manager on multi-monitor setups](/blog/clipboard-tools-on-multi-monitor-windows-setups)."
+    },
+    {
+      "type": "heading",
+      "text": "Related reading"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[How to Move Title to the Right or Top Edge](/blog/how-to-move-the-title-shelf-to-the-right-edge)",
+        "[How to Use a Clipboard Manager on Multiple Monitors](/blog/clipboard-tools-on-multi-monitor-windows-setups)",
+        "[Left, Right or Top: Where to Put the Title Shelf](/blog/left-edge-vs-right-edge-handedness-and-taskbars)",
+        "[Title Settings Explained: Behaviour, Position, Appearance](/blog/title-settings-map-behaviour-position-appearance)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[How to use multiple monitors in Windows (Microsoft Support)](https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows) \u2014 arranging displays and Identify."
+      ]
+    }
+  ],
+  "seoTitle": "How to Pick Which Monitor Title Uses | Title",
+  "seoDescription": "How to pick which monitor Title uses, what happens when a display disconnects, and the best edge to use on dual and ultrawide setups.",
+  "authorSlug": "deepender-yadav",
+  "publishedIso": "2026-08-21",
+  "lastmodIso": "2026-11-21",
+  "prevSlug": null,
+  "nextSlug": "how-to-tune-hover-sensitivity-in-title"
+}

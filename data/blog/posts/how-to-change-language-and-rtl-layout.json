@@ -1,0 +1,233 @@
+{
+  "id": "457",
+  "slug": "how-to-change-language-and-rtl-layout",
+  "title": "How to Change Title's Language (and RTL Layout)",
+  "excerpt": "Change Title's interface language in the Behaviour tab, choose from 31 languages or follow Windows, and see how Arabic, Persian and Hebrew switch to RTL.",
+  "description": "Change Title's language in Settings > Behaviour > Language: pick one of 31 languages or System Default. Arabic, Persian and Hebrew use RTL.",
+  "keywords": "Title language, change Title language, Title rtl layout, Title arabic, Title system default language",
+  "category": "Title Guides",
+  "cluster": "C14 Title How-To",
+  "coverImage": "/assets/blog-images/how-to-change-language-and-rtl-layout.webp",
+  "image": "/assets/blog-images/how-to-change-language-and-rtl-layout.webp",
+  "imageAlt": "How to Change Title's Language (and RTL Layout) \u2014 Title Guide",
+  "imageCredit": "Title Desk Collection",
+  "date": "Aug 21, 2026",
+  "updated": "Nov 21, 2026",
+  "readTime": "6 min read",
+  "related": [
+    "title-settings-map-behaviour-position-appearance",
+    "right-to-left-text-on-the-windows-clipboard",
+    "translating-a-desktop-utility-into-30-languages"
+  ],
+  "author": {
+    "slug": "deepender-yadav",
+    "name": "Shubham Jangra",
+    "role": "Creator & Developer",
+    "bio": "Shubham Jangra created Title and builds and tests it, from the edge-hover shelf to each release. A B.Tech Computer Science Engineering student, Shubham Jangra writes the Title guides, comparisons and developer posts, and checks product details against the app's source code.",
+    "github": "https://github.com/webshubham259",
+    "linkedin": "https://www.linkedin.com/in/webshubham259/",
+    "avatar": "/assets/authors/deepender-yadav.webp"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "To change Title's language, right-click the tray icon, select **Settings**, and on the **Behaviour** tab choose a language from the **Language** dropdown at the top of **General & Startup**. Title offers 31 languages plus **System Default (Auto)**, which follows your Windows language. Arabic, Persian and Hebrew switch the interface to a right-to-left (RTL) layout automatically."
+    },
+    {
+      "type": "heading",
+      "text": "How to change the language"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Right-click the Title icon in the system tray (it may be under the arrow that shows hidden icons) and select **Settings**.",
+        "Open the **Behaviour** tab.",
+        "Under **General & Startup**, open the **Language** dropdown. It's the first setting in that section.",
+        "Select a language, or **System Default (Auto)** to follow Windows."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The language setting isn't on the Appearance tab, which holds only the copy indicator, text size and sound settings."
+    },
+    {
+      "type": "heading",
+      "text": "What System Default (Auto) does"
+    },
+    {
+      "type": "paragraph",
+      "text": "**System Default (Auto)** is the starting value. Title matches your Windows language to one of its 31 languages and falls back to English (US) if there's no match. Choosing a specific language overrides that, and Title then keeps that language whatever Windows is set to. Select **System Default (Auto)** again to go back to following Windows. The welcome tour plays in your Windows language whatever this is set to, and it doesn't change this setting."
+    },
+    {
+      "type": "heading",
+      "text": "The 31 languages"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "English (US)",
+          "Spanish",
+          "French"
+        ],
+        [
+          "German",
+          "Italian",
+          "Portuguese"
+        ],
+        [
+          "Russian",
+          "Japanese",
+          "Korean"
+        ],
+        [
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "Hindi"
+        ],
+        [
+          "Arabic",
+          "Persian",
+          "Bengali"
+        ],
+        [
+          "Turkish",
+          "Vietnamese",
+          "Polish"
+        ],
+        [
+          "Dutch",
+          "Swedish",
+          "Indonesian"
+        ],
+        [
+          "Ukrainian",
+          "Greek",
+          "Czech"
+        ],
+        [
+          "Romanian",
+          "Hungarian",
+          "Danish"
+        ],
+        [
+          "Finnish",
+          "Thai",
+          "Hebrew"
+        ],
+        [
+          "Norwegian",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The translations ship with the app, so there are no separate language packs to download. Each language has a complete set of translated strings, with correct plural forms (\"1 file\", \"5 files\") and local number formats. [What it takes to translate a desktop app into 31 languages](/blog/translating-a-desktop-utility-into-30-languages) covers how they're built and kept in step."
+    },
+    {
+      "type": "heading",
+      "text": "How the right-to-left layout works"
+    },
+    {
+      "type": "paragraph",
+      "text": "For **Arabic**, **Persian** and **Hebrew**, Title sets its interface direction to right-to-left, so its labels and layout read from the right the way RTL readers expect. Nothing else needs to be configured."
+    },
+    {
+      "type": "paragraph",
+      "text": "Two things don't change:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**The screen edge.** Choosing an RTL language doesn't move the shelf. Its position is set separately by **Edge Placement** on the Position tab (Left, Top or Right). If you'd like the shelf on the right, [move the Title shelf to the right edge](/blog/how-to-move-the-title-shelf-to-the-right-edge).",
+        "**What you copied.** The language setting only translates Title's own labels. Clipboard items are stored and pasted exactly as you copied them, in any script, so an Arabic interface can hold English, Japanese or Hindi text side by side."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "How mixed right-to-left and left-to-right text behaves when you copy and paste between apps is covered in [how right-to-left text behaves on the Windows clipboard](/blog/right-to-left-text-on-the-windows-clipboard)."
+    },
+    {
+      "type": "heading",
+      "text": "Making text easier to read"
+    },
+    {
+      "type": "paragraph",
+      "text": "If a script looks small at the default size, change **Text size** on the **Appearance** tab under **Typography**. There are three options: **Small** (0.85\u00d7), **Normal** (1.0\u00d7, the default) and **Large** (1.15\u00d7). Text size isn't shown when the shelf is docked to the top edge. [Title's settings explained](/blog/title-settings-map-behaviour-position-appearance) lists every option."
+    },
+    {
+      "type": "heading",
+      "text": "FAQ"
+    },
+    {
+      "type": "heading3",
+      "text": "Does Title's language change Windows' language?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. It only affects Title. Windows display language is set in Windows Settings."
+    },
+    {
+      "type": "heading3",
+      "text": "Why is Title in English when Windows isn't?"
+    },
+    {
+      "type": "paragraph",
+      "text": "With **System Default (Auto)**, Title falls back to English (US) if your Windows language isn't one of its 31. Pick the closest language manually in the **Language** dropdown."
+    },
+    {
+      "type": "heading3",
+      "text": "A translation looks wrong. Where can I report it?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use **Submit Feedback** in the **About Title** card at the bottom of any Settings tab, which opens the project's GitHub issues. [How to report a bug in Title](/blog/how-to-report-a-bug-in-title) explains what to include."
+    },
+    {
+      "type": "heading3",
+      "text": "Win+V stopped working after I added a Windows language. Is that Title?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. That's a Windows issue; see [Win+V stopped working after a language pack](/blog/language-packs-that-steal-win-plus-v)."
+    },
+    {
+      "type": "heading",
+      "text": "Related reading"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Title Settings Explained: Behaviour, Position, Appearance](/blog/title-settings-map-behaviour-position-appearance)",
+        "[How to Move Title to the Right or Top Edge](/blog/how-to-move-the-title-shelf-to-the-right-edge)",
+        "[How to Report a Bug in Title](/blog/how-to-report-a-bug-in-title)",
+        "[How to Install Title on Windows 10 and 11](/blog/how-to-install-title-on-windows-10-and-11)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Text directionality (Microsoft Learn)](https://learn.microsoft.com/en-us/globalization/fonts-layout/text-directionality) \u2014 how right-to-left scripts and layouts work.",
+        "[Manage the language and keyboard/input layout settings in Windows (Microsoft Support)](https://support.microsoft.com/en-us/windows/hardware/input-devices/manage-the-language-and-keyboard-input-layout-settings-in-windows) \u2014 the Windows display language is set under Time & language > Language & region."
+      ]
+    }
+  ],
+  "seoTitle": "How to Change Title's Language (and RTL Layout)",
+  "seoDescription": "Change Title's language in Settings > Behaviour > Language: pick one of 31 languages or System Default. Arabic, Persian and Hebrew use RTL.",
+  "authorSlug": "deepender-yadav",
+  "publishedIso": "2026-08-21",
+  "lastmodIso": "2026-11-21",
+  "prevSlug": "how-to-keep-title-quiet-in-fullscreen-games",
+  "nextSlug": "how-title-updates-on-github-builds"
+}

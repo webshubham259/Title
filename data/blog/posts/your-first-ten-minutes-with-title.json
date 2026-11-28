@@ -1,0 +1,244 @@
+{
+  "id": "440",
+  "slug": "your-first-ten-minutes-with-title",
+  "title": "Title Quick Start: Open, Paste, Drag and Pin",
+  "excerpt": "The core Title moves in ten minutes: open the shelf, paste with a click, drag images and files out, pin what you reuse, and find old copies with search.",
+  "description": "Title quick start for new users: open the shelf from the screen edge or Alt+C, click to paste, drag images and files out, pin, search and stack items.",
+  "keywords": "Title getting started, Title quick start, how to use Title, Title tutorial, Title basics",
+  "category": "Title Guides",
+  "cluster": "C14 Title How-To",
+  "coverImage": "/assets/blog-images/your-first-ten-minutes-with-title.webp",
+  "image": "/assets/blog-images/your-first-ten-minutes-with-title.webp",
+  "imageAlt": "Title Quick Start: Open, Paste, Drag and Pin \u2014 Title Guide",
+  "imageCredit": "Title Desk Collection",
+  "date": "Aug 21, 2026",
+  "updated": "Nov 21, 2026",
+  "readTime": "6 min read",
+  "related": [
+    "how-to-install-title-on-windows-10-and-11",
+    "title-settings-map-behaviour-position-appearance",
+    "how-to-filter-text-links-images-and-files"
+  ],
+  "author": {
+    "slug": "deepender-yadav",
+    "name": "Shubham Jangra",
+    "role": "Creator & Developer",
+    "bio": "Shubham Jangra created Title and builds and tests it, from the edge-hover shelf to each release. A B.Tech Computer Science Engineering student, Shubham Jangra writes the Title guides, comparisons and developer posts, and checks product details against the app's source code.",
+    "github": "https://github.com/webshubham259",
+    "linkedin": "https://www.linkedin.com/in/webshubham259/",
+    "avatar": "/assets/authors/deepender-yadav.webp"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Title keeps everything you copy on a shelf at the edge of your screen. Push the pointer against the left edge of your main display, or press **Alt+C**, to open it. Click a card to paste it into the app you were using, drag an image or file card straight into another app, and pin anything you want to keep. The steps below take about ten minutes and assume Title is already installed; if it isn't, start with [how to install Title](/blog/how-to-install-title-on-windows-10-and-11)."
+    },
+    {
+      "type": "heading",
+      "text": "1. Open and close the shelf"
+    },
+    {
+      "type": "paragraph",
+      "text": "Title runs in the system tray, at the right end of the taskbar. There are three ways to open the shelf:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Hover:** move the pointer all the way to the left edge of the main display and hold it there for a moment. The trigger is a strip a few pixels wide.",
+        "**Shortcut:** press **Alt+C**. Press it again to close.",
+        "**Tray icon:** left-click it to toggle the shelf."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "To close the shelf, move the pointer away from it or press **Esc**. If the shelf opens when you don't want it to, turn off **Hover Activation** in Settings and use the shortcut only; [how to turn hover off and use only the hotkey](/blog/how-to-turn-hover-off-and-use-only-the-hotkey) shows how. If you'd rather the shelf wait a moment at the edge, set **Open Delay** under **Shortcuts & Hover** in Settings, up to 1000 ms. The hotkey and the tray still open it at once."
+    },
+    {
+      "type": "heading",
+      "text": "2. Copy a few different things"
+    },
+    {
+      "type": "paragraph",
+      "text": "Copy as you normally would, with **Ctrl+C** or **Copy** in any app. Try a mix so you can see how each type looks:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Copy this",
+        "It appears as"
+      ],
+      "rows": [
+        [
+          "A paragraph from a web page or document",
+          "A text card (formatting is kept for pasting back, up to a size limit)"
+        ],
+        [
+          "A web address",
+          "A link card with an offline preview of the site name"
+        ],
+        [
+          "A colour code such as `#1E90FF`",
+          "A colour card"
+        ],
+        [
+          "A screenshot (Win+Shift+S) or a copied image",
+          "An image card"
+        ],
+        [
+          "Files or folders copied in File Explorer",
+          "A file card that points to the originals"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "New copies go to the top. Copying something that's already on the shelf moves it back to the top instead of adding a duplicate. Copies from password managers that mark their data as private are skipped."
+    },
+    {
+      "type": "paragraph",
+      "text": "The **History capacity** setting, under **Clipboard Rules**, defaults to 250 items. Pinned and noted cards count toward that total, but they're never removed to make room. Your history is still there after a restart."
+    },
+    {
+      "type": "heading",
+      "text": "3. Paste with a click"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Click where you want to paste, in a document, chat box or form.",
+        "Open the shelf.",
+        "Click the card."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The shelf closes, puts the item on the clipboard and pastes it into the app you were using. The shelf doesn't take focus away from that app, so your cursor stays where it was. If Title can't find the right window, it shows a message telling you the item is on the clipboard so you can press **Ctrl+V** yourself."
+    },
+    {
+      "type": "paragraph",
+      "text": "Each card also has a **Copy** button, which puts the item on the clipboard without pasting it. On a text card, **Shift+click** pastes it as plain text, without its formatting."
+    },
+    {
+      "type": "heading",
+      "text": "4. Drag an image or file out"
+    },
+    {
+      "type": "paragraph",
+      "text": "Image and file cards can be dragged into any app that accepts dropped files: a File Explorer folder, an email, a chat window or an image editor."
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Open the shelf.",
+        "Press and hold on an image or file card.",
+        "Drag it over the other app's window and release."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Files are dragged as the original files. Images are dropped as PNG files. Text, link, colour and code cards can't be dragged; click them to paste instead. [How to drag an item out of Title](/blog/how-to-drag-an-item-out-of-title-into-any-app) covers apps that behave differently."
+    },
+    {
+      "type": "heading",
+      "text": "5. Pin what you reuse"
+    },
+    {
+      "type": "paragraph",
+      "text": "Select **Pin** on a card to move it into the pinned drawer above your recent items. The drawer starts collapsed; open it from the pin pill that shows how many items are pinned. Pinned cards count toward the history limit but are never removed to make room, and the auto-delete timer, **Clear all history** and **Clear unpinned on restart** leave them alone. Select **Unpin** to return an item to normal history."
+    },
+    {
+      "type": "paragraph",
+      "text": "Good things to pin are a signature, an address, a logo or a link you paste every day. Don't pin passwords or customer details. [How to pin and unpin items in Title](/blog/how-to-pin-and-unpin-items-in-title) has more."
+    },
+    {
+      "type": "heading",
+      "text": "6. Find an older copy"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Search:** type in the **Search history...** box. It matches the text of text and link cards, file names, a link's page title and notes, in any word order. Images show only when their note matches, and long text is matched only on its first 300 characters. To add a note, right-click a card and choose **Add note\u2026**; a note can be up to 120 characters. Press **Esc** to clear the search. [How to search clipboard history in Title](/blog/how-to-search-clipboard-history-in-title) has tips.",
+        "**Filters:** use the icon buttons at the top to show **All**, **Text**, **Links**, **Images**, **Files** or **Colors**. Hover over one to see its name. The smiley button beside them opens an emoji picker; clicking an emoji pastes it."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "7. Stack related images and files"
+    },
+    {
+      "type": "paragraph",
+      "text": "Drag one image or file card onto another to combine them into a stack, then drag the whole stack into an app in one go. A stack holds up to 10 items. Text and link cards can't be stacked. [How to merge and split stacks in Title](/blog/how-to-merge-and-split-stacks-in-title) shows how to add to a stack and take items back out."
+    },
+    {
+      "type": "heading",
+      "text": "8. Preview an item"
+    },
+    {
+      "type": "paragraph",
+      "text": "Select a card's preview button to open the preview flyout. It shows the full image, up to 20,000 characters of text, or the contents of a stack, where you can select several items and copy or paste them together. [How to use the preview flyout](/blog/how-to-use-the-preview-flyout) goes through every button."
+    },
+    {
+      "type": "heading",
+      "text": "9. Pause recording when you need to"
+    },
+    {
+      "type": "paragraph",
+      "text": "Turn on **Incognito mode** before copying something sensitive. Title stops recording new copies until you turn it off, and anything copied in the meantime isn't added later. You'll find it on the Behaviour tab of Settings and in the tray menu as **Incognito (pause capture)**. [How to use incognito mode in Title](/blog/how-to-use-incognito-mode-in-title) has the details."
+    },
+    {
+      "type": "heading",
+      "text": "FAQ"
+    },
+    {
+      "type": "heading3",
+      "text": "Can I replay the Title tutorial?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes. Right-click the tray icon and choose **Replay Welcome Tour**. The tour plays on example items, so your own history is never shown in it."
+    },
+    {
+      "type": "heading3",
+      "text": "Why doesn't the shelf open when I move to the edge?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Check that Title is running in the tray, that you're on the display chosen under **Display Screen**, and that you're at the edge set under **Edge Placement**. A fullscreen game or video also pauses hover while **Fullscreen Protection** is on. **Alt+C** works either way."
+    },
+    {
+      "type": "heading3",
+      "text": "Can I move the shelf to the right or top edge?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes. Right-click the tray icon, select **Settings**, open the **Position** tab and change **Edge Placement** to **Right** or **Top**."
+    },
+    {
+      "type": "heading3",
+      "text": "Does Title replace Win+V?"
+    },
+    {
+      "type": "paragraph",
+      "text": "It can. Title keeps more history, survives restarts and keeps files copied in Explorer (as links to the originals), which Win+V doesn't. Running both records every copy twice, so consider turning Windows clipboard history off once you've settled in."
+    },
+    {
+      "type": "heading",
+      "text": "Related reading"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[How to Install Title on Windows 10 and 11](/blog/how-to-install-title-on-windows-10-and-11)",
+        "[Title Settings Explained: Behaviour, Position, Appearance](/blog/title-settings-map-behaviour-position-appearance)",
+        "[How to Filter Title by Text, Links, Images and Files](/blog/how-to-filter-text-links-images-and-files)"
+      ]
+    }
+  ],
+  "seoTitle": "Title Quick Start: Open, Paste, Drag and Pin | Title",
+  "seoDescription": "Title quick start for new users: open the shelf from the screen edge or Alt+C, click to paste, drag images and files out, pin, search and stack items.",
+  "authorSlug": "deepender-yadav",
+  "publishedIso": "2026-08-21",
+  "lastmodIso": "2026-11-21",
+  "prevSlug": "how-to-install-title-on-windows-10-and-11",
+  "nextSlug": null
+}
