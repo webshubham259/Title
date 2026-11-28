@@ -1,0 +1,243 @@
+{
+  "id": "439",
+  "slug": "how-to-install-title-on-windows-10-and-11",
+  "title": "How to Install Title on Windows 10 and 11",
+  "excerpt": "Install Title from GitHub, find the shelf on first launch, and check that copying, pasting and dragging all work.",
+  "description": "How to install Title on Windows 10 or 11 from GitHub, open the shelf for the first time and pick the right settings.",
+  "keywords": "install Title, Title download, Title windows 11, Title microsoft store, Title github installer",
+  "category": "Title Guides",
+  "cluster": "C14 Title How-To",
+  "coverImage": "/assets/blog-images/how-to-install-title-on-windows-10-and-11.webp",
+  "image": "/assets/blog-images/how-to-install-title-on-windows-10-and-11.webp",
+  "imageAlt": "How to Install Title on Windows 10 and 11 \u2014 Title Guide",
+  "imageCredit": "Title Desk Collection",
+  "date": "Jul 14, 2026",
+  "updated": "Nov 21, 2026",
+  "readTime": "6 min read",
+  "related": [
+    "your-first-ten-minutes-with-title",
+    "title-settings-map-behaviour-position-appearance",
+    "how-to-uninstall-title-cleanly"
+  ],
+  "author": {
+    "slug": "deepender-yadav",
+    "name": "Shubham Jangra",
+    "role": "Creator & Developer",
+    "bio": "Shubham Jangra created Title and builds and tests it, from the edge-hover shelf to each release. A B.Tech Computer Science Engineering student, Shubham Jangra writes the Title guides, comparisons and developer posts, and checks product details against the app's source code.",
+    "github": "https://github.com/webshubham259",
+    "linkedin": "https://www.linkedin.com/in/webshubham259/",
+    "avatar": "/assets/authors/deepender-yadav.webp"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "To install Title, download **Title-Setup-0.1.0.exe** from the Title GitHub releases page and run it. It runs on 64-bit (x64) Windows 10 and Windows 11, it's free, and there's no account to create. Once it's running, push your mouse pointer against the left edge of your main screen, or press **Alt+C**, and the shelf slides out."
+    },
+    {
+      "type": "heading",
+      "text": "Before you install"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Windows version:** Windows 10 or Windows 11.",
+        "**Processor:** x64 only. There's no ARM64 build.",
+        "**Price and licence:** free download from GitHub.",
+        "**GitHub installer:** free download from GitHub."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "",
+        "GitHub installer"
+      ],
+      "rows": [
+        [
+          "File",
+          "`Title-Setup-0.1.0.exe`"
+        ],
+        [
+          "Installs to",
+          "`%LOCALAPPDATA%\\Programs\\Title` by default, for your user account only"
+        ],
+        [
+          "Updates",
+          "Built-in updater: Automatic (default), Notify me or Off"
+        ],
+        [
+          "Data folder",
+          "`%APPDATA%\\Title`"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": " A short version: choose the Store if you'd like Windows to handle installs and updates, and GitHub if you want to control when updates arrive."
+    },
+    {
+      "type": "heading",
+      "text": "Install from GitHub"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Open the [Title releases page](https://github.com/webshubham259/Title/releases) on GitHub. The latest release is at the top.",
+        "Under **Assets**, download `Title-Setup-0.1.0.exe` (the version number changes with each release).",
+        "Open the downloaded file. The project says the GitHub installer isn't code-signed yet, so Windows SmartScreen may show a warning. If it does, check that the file came from the official releases page, then choose **More info** and **Run anyway**.",
+        "Follow the installer. It installs for your user account, and you can change the install folder if you want.",
+        "Finish the installer. It adds an **Title** shortcut to the desktop and the Start menu."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "If Title doesn't start on its own, open it from the Start menu."
+    },
+    {
+      "type": "heading",
+      "text": "Find the shelf on first launch"
+    },
+    {
+      "type": "paragraph",
+      "text": "Title has no main window. It runs in the system tray and keeps the shelf hidden at the screen edge until you ask for it."
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Look for the Title icon at the right end of the taskbar. If it isn't visible, select the arrow that shows hidden icons.",
+        "Move the pointer all the way to the **left edge** of your main display and hold it there. The trigger strip is only a few pixels wide, and the shelf opens after a 40 ms pause.",
+        "Or press **Alt+C**, or left-click the tray icon. Both open and close the shelf.",
+        "Move the pointer away from the shelf, or press **Esc**, to close it."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Title starts automatically when you sign in, because **Launch at login** is on by default. It starts silently in the tray."
+    },
+    {
+      "type": "heading",
+      "text": "Check that it works"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Select some text in any app and press **Ctrl+C**.",
+        "Open the shelf. The text appears at the top as a card.",
+        "Click into a document or chat, open the shelf and click the card. Title pastes it into the app you were using.",
+        "Take a screenshot with **Windows logo key + Shift + S**, open the shelf and drag the image card into a File Explorer folder or an app that accepts images."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Text and link cards are pasted by clicking; images and files can also be dragged out. [Your first 10 minutes with Title](/blog/your-first-ten-minutes-with-title) covers pinning, search, filters and stacks next."
+    },
+    {
+      "type": "heading",
+      "text": "Settings to change first"
+    },
+    {
+      "type": "paragraph",
+      "text": "Right-click the tray icon and select **Settings**. Most people adjust one or two of these:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Display Screen** (Position tab): which monitor the shelf uses. See [how to pick which monitor Title uses](/blog/how-to-pick-which-monitor-title-uses).",
+        "**Global Toggle Shortcut** (Behaviour tab, Shortcuts & Hover): change Alt+C if another app already uses it. See [how to change the Title toggle hotkey](/blog/how-to-change-the-title-toggle-hotkey).",
+        "**Hover Activation** (Behaviour tab, Shortcuts & Hover): turn it off if the shelf opens when you don't want it; the shortcut still works.",
+        "**Open Delay** (Behaviour tab, Shortcuts & Hover): how long the pointer waits at the edge before a hover opens the shelf. The default is **Instant**, and the shortcut and tray icon are not affected.",
+        "**History capacity** (Behaviour tab, Clipboard Rules): 100, 250 (default), 500 or 1000 items."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "[Title settings explained](/blog/title-settings-map-behaviour-position-appearance) lists every option with its default."
+    },
+    {
+      "type": "heading",
+      "text": "Updating Title"
+    },
+    {
+      "type": "paragraph",
+      "text": "On the GitHub build, the **Automatic updates** setting in the **Updates** group on the Behaviour tab is set to **Automatic** by default: Title checks a few seconds after it starts, downloads new versions in the background and installs them when you quit. **Notify me** asks first, **Off** stops automatic checks, and **Check for updates** works in every mode. [How Title updates on GitHub builds](/blog/how-title-updates-on-github-builds) explains each mode."
+    },
+    {
+      "type": "paragraph",
+      "text": "Either way, the version number is on the **About Title** card at the bottom of the Settings window. **What's New** is the (i) button in the Settings header."
+    },
+    {
+      "type": "heading",
+      "text": "Uninstalling"
+    },
+    {
+      "type": "paragraph",
+      "text": "Select **Start > Settings > Apps > Installed apps**, find Title, then select **More** (**...**) > **Uninstall**. Your history and settings may stay in the data folder afterwards, so delete `%APPDATA%\\Title` if you want a clean removal. [How to uninstall Title cleanly](/blog/how-to-uninstall-title-cleanly) covers both builds."
+    },
+    {
+      "type": "heading",
+      "text": "FAQ"
+    },
+    {
+      "type": "heading3",
+      "text": "Is Title free?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes. It's free download from GitHub, with no account, no paid tier and no telemetry."
+    },
+    {
+      "type": "heading3",
+      "text": "Does Title work on ARM PCs, macOS or Linux?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. It's built for x64 Windows 10 and 11 only."
+    },
+    {
+      "type": "heading3",
+      "text": "Does Title need an internet connection?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. Your clipboard history stays on your PC and nothing is synced. The GitHub build connects to GitHub to check for updates unless you set **Automatic updates** to **Off**. Pressing **Check for updates** still connects. The Store build makes no update requests of its own."
+    },
+    {
+      "type": "heading3",
+      "text": "Is there a portable version?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Title is available as a direct GitHub installer."
+    },
+    {
+      "type": "heading",
+      "text": "Related reading"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Title Quick Start: Open, Paste, Drag and Pin](/blog/your-first-ten-minutes-with-title)",
+        "[Title Settings Explained: Behaviour, Position, Appearance](/blog/title-settings-map-behaviour-position-appearance)",
+        "[How to Uninstall Title Cleanly](/blog/how-to-uninstall-title-cleanly)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Title releases (GitHub)](https://github.com/webshubham259/Title/releases) \u2014 installer downloads and release notes.",
+        "[Uninstall or remove apps and programs in Windows (Microsoft Support)](https://support.microsoft.com/en-us/windows/uninstall-or-remove-apps-and-programs-in-windows-4b55f974-2cc6-2d2b-d092-5905080eaf98) \u2014 Installed apps uninstall path."
+      ]
+    }
+  ],
+  "seoTitle": "How to Install Title on Windows 10 and 11 | Title",
+  "seoDescription": "How to install Title on Windows 10 or 11 from GitHub or the Microsoft Store, open the shelf for the first time and pick the right settings.",
+  "authorSlug": "deepender-yadav",
+  "publishedIso": "2026-07-14",
+  "lastmodIso": "2026-11-21",
+  "prevSlug": "store-ratings-vs-actual-clipboard-quality",
+  "nextSlug": "your-first-ten-minutes-with-title"
+}

@@ -1,0 +1,314 @@
+{
+  "id": "104",
+  "slug": "microsoft-store-clipboard-apps-vs-github-releases",
+  "title": "Clipboard Managers on the Microsoft Store vs GitHub",
+  "excerpt": "Which clipboard managers you can get from the Microsoft Store, which are GitHub-only, and how to choose and verify a download channel safely.",
+  "description": "Which clipboard managers are on the Microsoft Store, which come only from GitHub, and how to choose a channel and check a clipboard app before you install it.",
+  "keywords": "microsoft store clipboard manager, clipboard manager microsoft store, open source clipboard manager microsoft store, ditto microsoft store, clipboard manager github download",
+  "category": "Tool Comparisons",
+  "cluster": "C3 Clipboard Managers Compared",
+  "coverImage": "/assets/blog-images/microsoft-store-clipboard-apps-vs-github-releases.webp",
+  "image": "/assets/blog-images/microsoft-store-clipboard-apps-vs-github-releases.webp",
+  "imageAlt": "Clipboard Managers on the Microsoft Store vs GitHub \u2014 Title Guide",
+  "imageCredit": "Title Desk Collection",
+  "date": "Aug 21, 2026",
+  "updated": "Nov 21, 2026",
+  "readTime": "6 min read",
+  "related": [
+    "ditto-microsoft-store-vs-github-which-to-install",
+    "best-open-source-clipboard-managers-in-2026",
+    "store-ratings-vs-actual-clipboard-quality"
+  ],
+  "author": {
+    "slug": "deepender-yadav",
+    "name": "Shubham Jangra",
+    "role": "Creator & Developer",
+    "bio": "Shubham Jangra created Title and builds and tests it, from the edge-hover shelf to each release. A B.Tech Computer Science Engineering student, Shubham Jangra writes the Title guides, comparisons and developer posts, and checks product details against the app's source code.",
+    "github": "https://github.com/webshubham259",
+    "linkedin": "https://www.linkedin.com/in/webshubham259/",
+    "avatar": "/assets/authors/deepender-yadav.webp"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Several well-known clipboard tools are on the Microsoft Store, including **Ditto**, **Title** and Microsoft's own **PowerToys** (for Advanced Paste). Others, such as **CopyQ** and **EcoPaste**, are distributed through GitHub and package managers instead. When an app is offered both ways, it's usually the same program: the Store version updates through the Store, and the GitHub version updates itself or by hand. Neither channel is a security audit, so check the publisher and the project before you install anything that can read everything you copy."
+    },
+    {
+      "type": "paragraph",
+      "text": "Title is made by the team behind this site; it's listed here alongside the other open-source options."
+    },
+    {
+      "type": "heading",
+      "text": "Which clipboard tools are on the Microsoft Store?"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "App",
+        "What it does",
+        "Microsoft Store",
+        "Other official channels",
+        "Licence"
+      ],
+      "rows": [
+        [
+          "Ditto",
+          "Searchable clipboard history",
+          "Yes",
+          "GitHub installer and portable zip, winget, Chocolatey",
+          "GPL-3.0"
+        ],
+        [
+          "Title",
+          "Screen-edge shelf for text, images and files",
+          "Yes",
+          "GitHub installer",
+          "Apache 2.0"
+        ],
+        [
+          "PowerToys (Advanced Paste)",
+          "Pastes as plain text, Markdown, JSON or a file",
+          "Yes",
+          "GitHub, winget; Chocolatey and Scoop (community)",
+          "MIT"
+        ],
+        [
+          "CopyQ",
+          "Scriptable clipboard manager",
+          "Not listed by the project",
+          "GitHub installer and portable zip, Scoop, Chocolatey",
+          "GPL-3.0"
+        ],
+        [
+          "EcoPaste",
+          "Clipboard manager with full-text search",
+          "Not listed by the project",
+          "GitHub releases",
+          "Apache 2.0"
+        ],
+        [
+          "ShareX",
+          "Screenshot tool, not a history manager",
+          "Yes",
+          "GitHub, Steam",
+          "GPL-3.0"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "\"Not listed by the project\" means the project's own site and README don't link to a Store version. A Store listing with a similar name from a different publisher isn't the same app."
+    },
+    {
+      "type": "paragraph",
+      "text": "Raycast's launcher, which includes clipboard history, is also on the Store; [Raycast clipboard history on Windows](/blog/title-vs-raycast-clipboard-dedicated-app-vs-launcher-feature) covers it. Smaller Store clipboard apps include Pasteboard, Clip Stack, ClipKeep and Paperclip. Check each listing's publisher and whether it links to source code before you trust it with your clipboard. [Do Microsoft Store ratings predict clipboard quality?](/blog/store-ratings-vs-actual-clipboard-quality) explains why star ratings say little about this."
+    },
+    {
+      "type": "heading",
+      "text": "Store vs GitHub: what actually differs"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "",
+        "Microsoft Store",
+        "GitHub releases"
+      ],
+      "rows": [
+        [
+          "Updates",
+          "Delivered through the Store",
+          "The app's own updater, or you download new versions"
+        ],
+        [
+          "Who checks the package",
+          "Microsoft certifies each submission",
+          "No one but the project; you can compare checksums if published"
+        ],
+        [
+          "How fast new versions arrive",
+          "After Store certification",
+          "As soon as the project publishes"
+        ],
+        [
+          "Portable version",
+          "No",
+          "Often (Ditto, CopyQ)"
+        ],
+        [
+          "Uninstall",
+          "Settings > Apps, like any app",
+          "Settings > Apps, or delete the portable folder"
+        ],
+        [
+          "Source code",
+          "Not shown on the listing",
+          "Next to the download"
+        ]
+      ]
+    },
+    {
+      "type": "heading3",
+      "text": "The Store doesn't mean a weaker app"
+    },
+    {
+      "type": "paragraph",
+      "text": "An older belief is that Store apps are sandboxed so tightly that a clipboard manager can't work properly. Today the Store accepts full desktop apps, packaged as MSIX or as ordinary MSI and EXE installers. Title's Store package, for example, declares the `runFullTrust` capability and has the same features as the GitHub build, minus the Updates settings; the difference is that updates come through the Store instead of its built-in updater."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some apps do store their data in a different place when installed from the Store. Ditto's privacy policy lists separate data locations for its standard, Store and portable versions, and [Ditto Store vs GitHub](/blog/ditto-microsoft-store-vs-github-which-to-install) walks through the practical differences."
+    },
+    {
+      "type": "heading3",
+      "text": "Certification isn't an audit"
+    },
+    {
+      "type": "paragraph",
+      "text": "Microsoft certifies Store submissions against its policies before they're published. That confirms who submitted the package and that it passed those checks. It doesn't mean anyone has reviewed how the app handles your clipboard data. A GitHub project's code is open to anyone, but that's only useful if someone reads it."
+    },
+    {
+      "type": "heading",
+      "text": "How to check a clipboard app before installing it"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "**Start from the project, not a search result.** Go to the app's official site or GitHub repository and follow its own link to the Store or its releases page. Avoid download portals and search ads.",
+        "**Check the publisher.** On a Store listing, read the publisher name, not just the app title, and make sure it matches the project.",
+        "**Check the licence and source.** If an app calls itself open source, its repository should have a LICENSE file on the release you're installing.",
+        "**Verify the download when you can.** If the project publishes checksums, compare them before running the installer (see below).",
+        "**Read the privacy statement.** Look for where history is stored and whether anything is sent over the network.",
+        "**Test with a dummy password.** Copy a fake password from your password manager's copy button, then search the app's history for it. [How to stop clipboard managers from saving secrets](/blog/how-to-stop-clipboard-managers-from-saving-secrets) covers what to do if it was saved."
+      ]
+    },
+    {
+      "type": "heading3",
+      "text": "Verifying a GitHub download"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some projects publish checksums with each release. CopyQ, for example, attaches a `checksums-sha512.txt` file to its GitHub releases. Download it to the same folder as the installer, then run this in PowerShell from that folder:"
+    },
+    {
+      "type": "code",
+      "code": "$expected = (Select-String -Path .\\checksums-sha512.txt -Pattern 'copyq-17.0.0-setup.exe' -SimpleMatch).Line.Split(' ')[0]\n(Get-FileHash .\\copyq-17.0.0-setup.exe -Algorithm SHA512).Hash -eq $expected",
+      "language": "powershell"
+    },
+    {
+      "type": "paragraph",
+      "text": "`True` means the installer matches the hash the project published. PowerShell's `-eq` ignores case, so the capital letters `Get-FileHash` prints don't matter. A match proves the file is the one the project released; it doesn't prove the project itself is trustworthy."
+    },
+    {
+      "type": "heading",
+      "text": "Which channel should you choose?"
+    },
+    {
+      "type": "heading3",
+      "text": "Choose the Microsoft Store if"
+    },
+    {
+      "type": "list",
+      "items": [
+        "you want updates handled for you without thinking about them,",
+        "your PC only allows Store installs, or",
+        "you prefer one place to install and remove apps."
+      ]
+    },
+    {
+      "type": "heading3",
+      "text": "Choose GitHub if"
+    },
+    {
+      "type": "list",
+      "items": [
+        "the app isn't on the Store (CopyQ, EcoPaste),",
+        "you need a portable version you can run without installing,",
+        "you want new releases as soon as they're published, or",
+        "you want to compare checksums before running an installer."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Install each app from one channel only. Running a Store copy and a GitHub copy of the same clipboard manager gives you two tray icons, two histories and two update paths. If you switch channels, uninstall the old copy first and clear its history if you don't want to keep it."
+    },
+    {
+      "type": "paragraph",
+      "text": "For Title specifically, [GitHub installer or Microsoft Store](/blog/title-github-vs-microsoft-store) compares the two builds, including how updates and data folders differ."
+    },
+    {
+      "type": "heading",
+      "text": "Is the built-in option enough?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Windows' own clipboard history needs no download at all. Press **Win+V** and select **Turn on**. It keeps your last 25 items, clears them on restart unless pinned, and doesn't store copied files. If that covers your day, you don't need either channel. If it doesn't, [the best open-source clipboard managers](/blog/best-open-source-clipboard-managers-in-2026) compares the main options."
+    },
+    {
+      "type": "heading",
+      "text": "FAQ"
+    },
+    {
+      "type": "heading3",
+      "text": "Is Ditto on the Microsoft Store?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes. Ditto's official site links to its Microsoft Store listing alongside the installer, portable version, winget and Chocolatey."
+    },
+    {
+      "type": "heading3",
+      "text": "Is CopyQ on the Microsoft Store?"
+    },
+    {
+      "type": "paragraph",
+      "text": "CopyQ's website and README don't list a Store version. Its official Windows downloads are the installer and portable zip on GitHub, plus Scoop and Chocolatey packages."
+    },
+    {
+      "type": "heading3",
+      "text": "Are Microsoft Store apps safer than GitHub downloads?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Store confirms the publisher and certifies submissions, and it handles updates. That's a good baseline, but it isn't a review of how the app treats your data. A GitHub download from the official project, with a matching checksum, can be just as trustworthy."
+    },
+    {
+      "type": "heading",
+      "text": "Related reading"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Ditto Store vs GitHub: Which Should You Install?](/blog/ditto-microsoft-store-vs-github-which-to-install)",
+        "[Title: GitHub Installer or Microsoft Store Version?](/blog/title-github-vs-microsoft-store)",
+        "[Best Open-Source Clipboard Managers in 2026](/blog/best-open-source-clipboard-managers-in-2026)",
+        "[Do Microsoft Store Ratings Predict Clipboard App Quality?](/blog/store-ratings-vs-actual-clipboard-quality)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Publish apps to Microsoft Store (Microsoft Learn)](https://learn.microsoft.com/en-us/windows/apps/publish/) \u2014 MSIX, MSI and EXE submissions and certification.",
+        "[Ditto website](https://sabrogden.github.io/Ditto/) \u2014 official download channels, including the Microsoft Store.",
+        "[Ditto privacy policy](https://github.com/sabrogden/Ditto/wiki/Privacy-Policy) \u2014 data locations for standard, Store and portable versions.",
+        "[Title on the Microsoft Store](https://apps.microsoft.com/detail/9P3JMHN9M4NR) and [Title releases](https://github.com/webshubham259/Title/releases) \u2014 both distribution channels.",
+        "[Install PowerToys (Microsoft Learn)](https://learn.microsoft.com/en-us/windows/powertoys/install) \u2014 Store, GitHub, winget and community packages.",
+        "[CopyQ](https://hluk.github.io/CopyQ/) and [CopyQ releases](https://github.com/hluk/CopyQ/releases) \u2014 Windows install options and published checksums.",
+        "[EcoPaste (GitHub)](https://github.com/EcoPasteHub/EcoPaste) \u2014 licence and releases.",
+        "[ShareX (GitHub)](https://github.com/ShareX/ShareX) \u2014 Store, Steam and GitHub channels.",
+        "[Get-FileHash (Microsoft Learn)](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash) \u2014 hash algorithms and syntax."
+      ]
+    }
+  ],
+  "seoTitle": "Clipboard Managers on the Microsoft Store vs GitHub",
+  "seoDescription": "Which clipboard managers are on the Microsoft Store, which come only from GitHub, and how to choose a channel and check a clipboard app before you install it.",
+  "authorSlug": "deepender-yadav",
+  "publishedIso": "2026-08-21",
+  "lastmodIso": "2026-11-21",
+  "prevSlug": "best-open-source-clipboard-managers-in-2026",
+  "nextSlug": "free-vs-paid-clipboard-managers-what-you-actually-buy"
+}

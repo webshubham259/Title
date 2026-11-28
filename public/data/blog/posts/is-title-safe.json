@@ -1,0 +1,285 @@
+{
+  "id": "514",
+  "slug": "is-title-safe",
+  "title": "Is Title Safe? Privacy, Network and Storage Explained",
+  "excerpt": "What Title sends over the network, what it stores and encrypts, how it treats passwords, and the checks to run before you install it on Windows.",
+  "description": "Is Title safe? What the clipboard app sends over the network, what it stores and encrypts on disk, how it treats passwords, and how to verify it yourself.",
+  "keywords": "is Title safe, Title privacy, Title telemetry, Title encryption, Title security",
+  "category": "Privacy & Security",
+  "cluster": "C3 Clipboard Managers Compared",
+  "coverImage": "/assets/blog-images/is-title-safe.webp",
+  "image": "/assets/blog-images/is-title-safe.webp",
+  "imageAlt": "Is Title Safe? Privacy, Network and Storage Explained \u2014 Title Guide",
+  "imageCredit": "Title Desk Collection",
+  "date": "Sep 21, 2026",
+  "updated": "Nov 21, 2026",
+  "readTime": "6 min read",
+  "related": [
+    "is-windows-clipboard-history-safe",
+    "what-title-does-with-password-manager-copies",
+    "where-title-stores-data-on-disk"
+  ],
+  "author": {
+    "slug": "mohit-sehrawat",
+    "name": "Mohit Sehrawat",
+    "role": "Author & Testing Contributor",
+    "bio": "Mohit Sehrawat helps test Title, trying features on Windows and reporting bugs. A B.Tech Computer Science Engineering student focused on software testing and product quality, Mohit writes the troubleshooting and privacy guides.",
+    "github": "https://github.com/mohit-sehrawat1708",
+    "linkedin": "https://www.linkedin.com/in/mohit-sehrawat-67082a345/",
+    "avatar": "/assets/authors/mohit-sehrawat.webp"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Yes, Title is safe for everyday use if you install the genuine app from the Microsoft Store or its GitHub releases. It has no account, no cloud sync and no telemetry; the only automatic network traffic is the GitHub build's update check. Your history stays on your PC, and its index is encrypted with Windows DPAPI. Like any clipboard manager, though, it keeps copies of what you copy, so it isn't a place for passwords and doesn't protect you from malware already running on your PC."
+    },
+    {
+      "type": "paragraph",
+      "text": "Title is a free (Apache 2.0) clipboard manager for Windows 10 and 11, made by the team behind this site. Everything below comes from the app's source code at version 0.1.0. It's unrelated to the Drop feature Microsoft removed from the Edge browser; see [what happened to Microsoft Title](/blog/what-happened-to-microsoft-title-in-2026)."
+    },
+    {
+      "type": "heading",
+      "text": "Does Title send anything over the internet?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not your clipboard. This is the complete list of network requests in the code:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "When",
+        "What happens",
+        "Build"
+      ],
+      "rows": [
+        [
+          "3 seconds after launch, if **Automatic updates** is set to Automatic or Notify me",
+          "Checks GitHub Releases for a new version; in Automatic mode, downloads it in the background",
+          "GitHub only"
+        ],
+        [
+          "You click **Check for updates** or **Update**",
+          "Checks for, or downloads, a new version from GitHub",
+          "GitHub only"
+        ],
+        [
+          "You drag an image from a web page onto the shelf and the browser supplies only its web address",
+          "Downloads that one image",
+          "Both"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "There are no analytics or crash reports, and no account. Link cards are built from the copied web address without visiting the site, so no favicons or page previews are fetched. Links you open from the shelf open in your default browser."
+    },
+    {
+      "type": "paragraph",
+      "text": "The Microsoft Store build has no in-app updater at all; the Store handles updates. In the GitHub build, setting **Automatic updates** to **Off** stops every automatic request, and the **Check for updates** button still works when you want it. The three update modes are explained in [how Title updates on GitHub builds](/blog/how-title-updates-on-github-builds)."
+    },
+    {
+      "type": "paragraph",
+      "text": "To confirm this yourself, [watch the app's network activity](/blog/how-to-audit-whether-a-clipboard-app-talks-to-the-network) while you copy a unique string."
+    },
+    {
+      "type": "heading",
+      "text": "What Title stores, and what's encrypted"
+    },
+    {
+      "type": "paragraph",
+      "text": "Everything lives in your Windows user profile, in `%APPDATA%\\Title` for the GitHub build. The Store build's files are redirected by Windows into the app's package folder under `%LOCALAPPDATA%\\Packages`."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Data",
+        "Encrypted?"
+      ],
+      "rows": [
+        [
+          "History index (`items.json`): items, pins, notes, short text, file paths",
+          "Yes, with Windows DPAPI, when encryption is available"
+        ],
+        [
+          "Full text of clips over 300 characters (`payloads` folder)",
+          "No"
+        ],
+        [
+          "Captured images (`images` folder, PNG)",
+          "No"
+        ],
+        [
+          "Settings (`settings.json`)",
+          "No"
+        ],
+        [
+          "Temporary files staged for dragging",
+          "No"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "DPAPI ties the encryption to your Windows account. It helps if someone copies the file to another machine or signs in as a different user, but any program running as you can read it, and the images and long texts are plain files. Copied files are stored as references to the originals, never as copies. [Where Title stores data on disk](/blog/where-title-stores-data-on-disk) lists every file, and [does DPAPI protect clipboard history from other users?](/blog/does-dpapi-protect-clipboard-history-from-other-users) explains the limits."
+    },
+    {
+      "type": "heading",
+      "text": "How Title handles passwords and sensitive copies"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Password managers:** Title ignores copies carrying the standard Windows flags that ask apps to keep data out of clipboard history and monitoring. [What Title does with password manager copies](/blog/what-title-does-with-password-manager-copies) has the full list.",
+        "**Incognito mode:** pauses recording until you turn it off, from Settings \u2192 **Behaviour** or the tray menu. Nothing copied while it's on is saved, and anything copied during the pause isn't captured afterwards.",
+        "**Auto-delete timer:** removes items that are neither pinned nor noted after 1h, 6h, 24h or 7d. It's set to Never by default.",
+        "**Clear unpinned on restart:** empties history each time Title starts, except pinned and noted cards. Off by default.",
+        "**Clear options:** delete one item, clear the last hour, 6 hours or 24 hours, or clear all history. Pinned and noted cards stay."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Pinned and noted cards survive all of these, so don't pin or note one-time codes or passwords. A secret copied from a text editor or terminal is saved like any other text unless you pause capture first."
+    },
+    {
+      "type": "heading",
+      "text": "Microsoft Store build vs GitHub build"
+    },
+    {
+      "type": "paragraph",
+      "text": "Both are built from the same public repository; the difference is delivery."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "",
+        "Microsoft Store",
+        "GitHub installer"
+      ],
+      "rows": [
+        [
+          "Package",
+          "MSIX package with full-trust desktop capability",
+          "Per-user NSIS installer"
+        ],
+        [
+          "Updates",
+          "Through the Microsoft Store",
+          "Built-in updater: Automatic (default), Notify me or Off"
+        ],
+        [
+          "Automatic network use",
+          "None",
+          "Update checks only"
+        ],
+        [
+          "Store ID / source",
+          "9P3JMHN9M4NR, publisher \"Shubham Jangra\"",
+          "Releases on GitHub under webshubham259"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The Store package isn't a sandboxed app. It declares two capabilities: `internetClient`, and `runFullTrust`, which makes it a full-trust desktop app running at medium integrity, the same level as a normally installed program. Choose the Store build if your PC only allows Store apps or you'd rather have no in-app updater; choose GitHub if you want updates as soon as they're released. Choosing between the two builds is covered in more depth in [GitHub installer or Microsoft Store](/blog/title-github-vs-microsoft-store)."
+    },
+    {
+      "type": "heading",
+      "text": "Checks to run before you install"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Get it only from the [Microsoft Store listing](https://apps.microsoft.com/detail/9P3JMHN9M4NR) or the [GitHub releases page](https://github.com/webshubham259/Title/releases), never from a download mirror. Clipboard managers see everything you copy, so a fake installer is the real risk.",
+        "Check the publisher: \"Shubham Jangra\" on the Store, the webshubham259 account on GitHub, and an  in the repository.",
+        "Confirm the app never asks you to sign in. Title has no accounts.",
+        "Run only one clipboard manager, so every copy isn't recorded twice.",
+        "Decide on retention: turn on the **Auto-delete timer** or **Clear unpinned on restart** if others use your PC.",
+        "If you hand the PC on, uninstall Title and then check for and delete its data folder; [uninstalling Title cleanly](/blog/how-to-uninstall-title-cleanly) shows where to look."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "What no clipboard manager can protect you from"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Malware on your PC.** Any program running in your session can read the current clipboard, with or without a clipboard manager.",
+        "**Windows' own clipboard sync.** If **Clipboard history across your devices** is on in Windows Settings, Windows syncs copied text through your Microsoft account. Title doesn't change that setting.",
+        "**Pins and long retention.** The more history you keep, the more there is to find on a shared or lost laptop."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "FAQ"
+    },
+    {
+      "type": "heading3",
+      "text": "Does Title upload what I copy?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. There's no sync, account or telemetry in the code. The GitHub build contacts GitHub only to check for and download updates."
+    },
+    {
+      "type": "heading3",
+      "text": "Is Title made by Microsoft?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. It's an independent open-source app that's also distributed through the Microsoft Store. The Store publisher is \"Shubham Jangra\", not Microsoft Corporation."
+    },
+    {
+      "type": "heading3",
+      "text": "Is all of Title's data encrypted?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. Only the history index is encrypted with DPAPI. Images, long texts and settings are stored as regular files in your user profile."
+    },
+    {
+      "type": "heading3",
+      "text": "Can I use Title at work?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Check your organisation's policy first. Some IT departments block third-party clipboard managers or allow only Store apps."
+    },
+    {
+      "type": "heading",
+      "text": "Related reading"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Is Windows Clipboard History Safe?](/blog/is-windows-clipboard-history-safe)",
+        "[What Title Does With Password Manager Copies](/blog/what-title-does-with-password-manager-copies)",
+        "[How to Use Incognito Mode in Title](/blog/how-to-use-incognito-mode-in-title)",
+        "[How to Check If a Windows App Has Telemetry](/blog/telemetry-free-desktop-utilities-how-to-check)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Title source code (GitHub)](https://github.com/webshubham259/Title) \u2014 network requests, storage, encryption, exclusion flags and settings in version 0.1.0.",
+        "[Title (Microsoft Store)](https://apps.microsoft.com/detail/9P3JMHN9M4NR) \u2014 publisher and listed capabilities.",
+        "[safeStorage (Electron docs)](https://www.electronjs.org/docs/latest/api/safe-storage) \u2014 DPAPI-based encryption on Windows.",
+        "[CryptProtectData (Microsoft Learn)](https://learn.microsoft.com/en-us/windows/win32/api/dpapi/nf-dpapi-cryptprotectdata) \u2014 how DPAPI ties encryption to the user's credentials.",
+        "[App capability declarations (Microsoft Learn)](https://learn.microsoft.com/en-us/windows/uwp/packaging/app-capability-declarations) \u2014 full-trust packaged desktop apps run at medium integrity.",
+        "[Using the clipboard (Microsoft Support)](https://support.microsoft.com/en-us/windows/apps/using-the-clipboard) \u2014 clipboard history sync across devices."
+      ]
+    }
+  ],
+  "seoTitle": "Is Title Safe? Privacy and Security Explained",
+  "seoDescription": "Is Title safe? What the clipboard app sends over the network, what it stores and encrypts on disk, how it treats passwords, and how to verify it yourself.",
+  "authorSlug": "mohit-sehrawat",
+  "publishedIso": "2026-09-21",
+  "lastmodIso": "2026-11-21",
+  "prevSlug": "what-happened-to-microsoft-title-in-2026",
+  "nextSlug": null
+}

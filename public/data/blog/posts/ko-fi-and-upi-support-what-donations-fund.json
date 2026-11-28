@@ -1,0 +1,202 @@
+{
+  "id": "472",
+  "slug": "ko-fi-and-upi-support-what-donations-fund",
+  "title": "How to Support Title (Ko-fi, UPI) and What It Funds",
+  "excerpt": "Title is free with no paid tier. Here's how to donate through Ko-fi or UPI, where the money goes, and how to help without paying anything.",
+  "description": "Support Title with a Ko-fi or UPI donation, or for free: star the repo, leave a Store review, report bugs. Donations fund development, not paid features.",
+  "keywords": "support Title, Title donate, Title ko-fi, Title upi, is Title free",
+  "category": "Title Guides",
+  "cluster": "C14 Title How-To",
+  "coverImage": "/assets/blog-images/ko-fi-and-upi-support-what-donations-fund.webp",
+  "image": "/assets/blog-images/ko-fi-and-upi-support-what-donations-fund.webp",
+  "imageAlt": "How to Support Title (Ko-fi, UPI) and What It Funds \u2014 Title Guide",
+  "imageCredit": "Title Desk Collection",
+  "date": "Aug 21, 2026",
+  "updated": "Nov 21, 2026",
+  "readTime": "6 min read",
+  "related": [
+    "how-to-report-a-bug-in-title",
+    "how-to-build-from-source-for-the-curious",
+    "bus-factor-what-if-a-solo-app-goes-quiet"
+  ],
+  "author": {
+    "slug": "deepender-yadav",
+    "name": "Shubham Jangra",
+    "role": "Creator & Developer",
+    "bio": "Shubham Jangra created Title and builds and tests it, from the edge-hover shelf to each release. A B.Tech Computer Science Engineering student, Shubham Jangra writes the Title guides, comparisons and developer posts, and checks product details against the app's source code.",
+    "github": "https://github.com/webshubham259",
+    "linkedin": "https://www.linkedin.com/in/webshubham259/",
+    "avatar": "/assets/authors/deepender-yadav.webp"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "You can support Title with a donation through [Ko-fi](/supporttitle) (cards, PayPal and Apple Pay, from anywhere) or [UPI](/supporttitle/upi) (for donors in India), or without spending anything by starring the GitHub repository, reviewing the app in the Microsoft Store, or reporting bugs. Donations go to the developer to support ongoing work on the app. They don't unlock anything: Title is free download from GitHub, with no paid tier."
+    },
+    {
+      "type": "heading",
+      "text": "How to donate"
+    },
+    {
+      "type": "heading3",
+      "text": "From the website"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Open the [Support Title page](/supporttitle).",
+        "Choose **Ko-fi** for card, PayPal or Apple Pay payments. Ko-fi lets you give once or set up a monthly tip, and you don't need to create an account.",
+        "Or choose **UPI** to open the [UPI support page](/supporttitle/upi), then scan the QR code or use the UPI ID with GPay, PhonePe, Paytm, BHIM or another UPI app. The page notes that UPI payments carry no platform or gateway fees."
+      ]
+    },
+    {
+      "type": "heading3",
+      "text": "From inside Title"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Right-click the Title tray icon and select **Settings**.",
+        "Scroll to **Community & Support** at the bottom of any tab.",
+        "Select **Support via Ko-fi / UPI**. The support page opens in your browser."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Where the money goes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Title is a solo-maintained project in public beta, and the README presents donations as support for its ongoing development. The project doesn't publish a cost breakdown, so there's no official split between time, tools or services to report here."
+    },
+    {
+      "type": "paragraph",
+      "text": "What a donation does not do is buy anything. There is no premium version, licence key, subscription or donor-only feature. The GitHub installer and the Microsoft Store version are both free. The GitHub build has its own updater, and the Store build is updated through the Microsoft Store. The full source code is public. [GitHub installer or Microsoft Store](/blog/title-github-vs-microsoft-store) explains the difference between the two builds."
+    },
+    {
+      "type": "heading",
+      "text": "Ko-fi or UPI: which to use"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "",
+        "Ko-fi",
+        "UPI"
+      ],
+      "rows": [
+        [
+          "Who it suits",
+          "Donors anywhere",
+          "Donors in India"
+        ],
+        [
+          "How you pay",
+          "Card, PayPal or Apple Pay",
+          "Any UPI app (GPay, PhonePe, Paytm, BHIM)"
+        ],
+        [
+          "One-time or recurring",
+          "Either",
+          "One-time payment"
+        ],
+        [
+          "Account needed",
+          "No",
+          "Your existing UPI app"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Both go to the same project. Pick whichever is easier for you."
+    },
+    {
+      "type": "heading",
+      "text": "Ways to support Title for free"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Star the repository.** The **Star on GitHub** link in Settings (GitHub build) opens the [Title repository](https://github.com/webshubham259/Title). Stars help other people find the project.",
+        "**Review it in the Microsoft Store.** The Store build shows **Review on Microsoft Store** in the same place.",
+        "**Report bugs with clear steps.** Select **Submit Feedback** in Settings. [How to report a bug in Title](/blog/how-to-report-a-bug-in-title) has a template that makes reports quick to act on.",
+        "**Report content in the wrong category.** The README specifically asks for issues when Title mis-sorts content copied from a particular app.",
+        "**Contribute code.** The README welcomes help with roadmap items and a macOS port; open an issue to discuss scope first. [Building Title from source](/blog/how-to-build-from-source-for-the-curious) gets you set up.",
+        "**Tell people about it.** A fair write-up, including what it doesn't do, helps more than a five-star rating with no detail."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The support page also offers a sponsor placement for products and websites that want to be featured to Title's audience."
+    },
+    {
+      "type": "heading",
+      "text": "Why a free app asks for support"
+    },
+    {
+      "type": "paragraph",
+      "text": "A solo project depends on one person's time. Donations and contributions are part of what keeps updates coming, but the licence protects you either way: under Apache-2.0, anyone can fork and continue the code if development ever stops. [What happens if a solo app goes quiet](/blog/bus-factor-what-if-a-solo-app-goes-quiet) covers how to judge that risk for any small project."
+    },
+    {
+      "type": "heading",
+      "text": "FAQ"
+    },
+    {
+      "type": "heading3",
+      "text": "Is Title free?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes. Both the GitHub installer and the Microsoft Store version are free, with no account and no paid tier."
+    },
+    {
+      "type": "heading3",
+      "text": "Do donors get extra features or priority support?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. Every user gets the same app, and bug reports from everyone go through the same public GitHub Issues page."
+    },
+    {
+      "type": "heading3",
+      "text": "Can I donate without a Ko-fi account?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes. The support page notes that Ko-fi donations don't require creating an account."
+    },
+    {
+      "type": "heading",
+      "text": "Related reading"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[How to Report a Bug in Title](/blog/how-to-report-a-bug-in-title)",
+        "[How to Build Title From Source on Windows](/blog/how-to-build-from-source-for-the-curious)",
+        "[Title Settings Explained: Behaviour, Position, Appearance](/blog/title-settings-map-behaviour-position-appearance)",
+        "[What Is Title? The Windows Clipboard Shelf Explained](/blog/what-is-title-app)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Title README (GitHub)](https://github.com/webshubham259/Title/blob/main/README.md) \u2014 licence, public beta status, support options and ways to contribute.",
+        "[Title repository (GitHub)](https://github.com/webshubham259/Title) \u2014 public source code under Apache-2.0.",
+        "[free (Apache Software Foundation)](https://www.apache.org/licenses/LICENSE-2.0) \u2014 the licence terms."
+      ]
+    }
+  ],
+  "seoTitle": "How to Support Title (Ko-fi, UPI) and What It Funds",
+  "seoDescription": "Support Title with a Ko-fi or UPI donation, or for free: star the repo, leave a Store review, report bugs. Donations fund development, not paid features.",
+  "authorSlug": "deepender-yadav",
+  "publishedIso": "2026-08-21",
+  "lastmodIso": "2026-11-21",
+  "prevSlug": "how-to-build-from-source-for-the-curious",
+  "nextSlug": "what-local-first-software-means-for-clipboard-apps"
+}

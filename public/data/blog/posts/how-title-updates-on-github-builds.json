@@ -1,0 +1,224 @@
+{
+  "id": "459",
+  "slug": "how-title-updates-on-github-builds",
+  "title": "How Title Updates: GitHub Build vs Microsoft Store",
+  "excerpt": "The GitHub build of Title updates itself from GitHub Releases in Automatic, Notify me or Off mode. The Microsoft Store build is updated by the Store.",
+  "description": "How Title auto-update works: the GitHub build has Automatic, Notify me and Off modes, while the Microsoft Store build is updated by the Store.",
+  "keywords": "Title auto update, Title update, Title check for updates, Title microsoft store update, turn off Title updates",
+  "category": "Title Guides",
+  "cluster": "C14 Title How-To",
+  "coverImage": "/assets/blog-images/how-title-updates-on-github-builds.webp",
+  "image": "/assets/blog-images/how-title-updates-on-github-builds.webp",
+  "imageAlt": "How Title Updates: GitHub Build vs Microsoft Store \u2014 Title Guide",
+  "imageCredit": "Title Desk Collection",
+  "date": "Jul 14, 2026",
+  "updated": "Nov 21, 2026",
+  "readTime": "6 min read",
+  "related": [
+    "how-to-install-title-on-windows-10-and-11",
+    "how-to-read-title-s-in-app-changelog",
+    "how-to-uninstall-title-cleanly"
+  ],
+  "author": {
+    "slug": "deepender-yadav",
+    "name": "Shubham Jangra",
+    "role": "Creator & Developer",
+    "bio": "Shubham Jangra created Title and builds and tests it, from the edge-hover shelf to each release. A B.Tech Computer Science Engineering student, Shubham Jangra writes the Title guides, comparisons and developer posts, and checks product details against the app's source code.",
+    "github": "https://github.com/webshubham259",
+    "linkedin": "https://www.linkedin.com/in/webshubham259/",
+    "avatar": "/assets/authors/deepender-yadav.webp"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "How Title updates depends on where you installed it. The **GitHub build** (the `Title-Setup` installer) updates itself from GitHub Releases, and by default it downloads new versions in the background and installs them when you quit. The **Microsoft Store build** has no updater of its own; new versions arrive through the Microsoft Store."
+    },
+    {
+      "type": "heading",
+      "text": "GitHub build: the three update modes"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the GitHub build, open **Settings** from the tray icon and go to the **Behaviour** tab. Under **Updates**, **Automatic updates** has three choices:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mode",
+        "What happens",
+        "Network use"
+      ],
+      "rows": [
+        [
+          "**Automatic** (default)",
+          "Checks GitHub 3 seconds after Title starts, downloads any new version in the background, and installs it when you quit",
+          "Update check and download from GitHub"
+        ],
+        [
+          "**Notify me**",
+          "Checks at launch and shows **Update** and **Skip**; nothing downloads until you select **Update**",
+          "Update check from GitHub"
+        ],
+        [
+          "**Off**",
+          "No automatic check at all",
+          "None, unless you select **Check for updates**"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Check for updates**, below the mode switch, works in all three modes. Its refresh button's tooltip reads \"Checking GitHub for updates...\" while it runs."
+    },
+    {
+      "type": "heading3",
+      "text": "Installing an update"
+    },
+    {
+      "type": "paragraph",
+      "text": "When an update is found, a card on the Behaviour tab says that a new Title version is available. Depending on the mode:"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "In **Notify me**, select **Update** to download it, or **Skip** to ignore it. **Skip** lasts only until Title next starts; the version is offered again after that.",
+        "Once the download finishes, the card shows that the update is ready, with a **Restart** control. Slide it to install the update now.",
+        "If you don't restart, **Automatic** mode installs the downloaded update when you quit Title."
+      ]
+    },
+    {
+      "type": "heading3",
+      "text": "Which mode to choose"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Automatic** keeps you current with no effort. Most people should leave it on.",
+        "**Notify me** suits you if you like to read the [in-app changelog](/blog/how-to-read-title-s-in-app-changelog) before installing. Reading release notes first is part of [checking any early-stage desktop app](/blog/how-to-evaluate-a-public-beta-desktop-app) before you rely on it.",
+        "**Off** suits locked-down or offline setups. With update mode **Off**, Title's own code makes no automatic network requests; you update by selecting **Check for updates** or by downloading a new installer yourself from the [Title releases page](https://github.com/webshubham259/Title/releases)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Microsoft Store build: updated by the Store"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Store build doesn't check GitHub and has no update modes. The Updates section is hidden from its Settings in both the side-edge and top-edge layouts."
+    },
+    {
+      "type": "paragraph",
+      "text": "New versions come through the Microsoft Store. Microsoft says it's making app updates automatic, with an option to pause them. To check right away:"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Open the **Microsoft Store** app.",
+        "Select **Check for Updates**."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "If Title has an update waiting, the Store installs it."
+    },
+    {
+      "type": "heading",
+      "text": "How to see which version you have"
+    },
+    {
+      "type": "paragraph",
+      "text": "The version number is on the **About Title** card at the bottom of every Settings tab, shown as **Title x.y.z**. While Settings is open, the (i) button in the header is **What's New**, and it opens the changelog at title.app in your browser. Compare your version with the latest entry there, or with the top release on GitHub."
+    },
+    {
+      "type": "heading",
+      "text": "Can you switch between the GitHub and Store builds?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, by uninstalling one and installing the other. The builds don't update into each other, and they keep their data in different places:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**GitHub build:** `%APPDATA%\\Title`",
+        "**Store build:** a folder that Windows manages inside the package, under `%LOCALAPPDATA%\\Packages\\`"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Plan on starting with an empty history after switching, and re-pin anything you rely on. [Title: GitHub installer or Microsoft Store](/blog/title-github-vs-microsoft-store) compares the two builds, and [how to uninstall Title cleanly](/blog/how-to-uninstall-title-cleanly) covers removing the old one."
+    },
+    {
+      "type": "heading",
+      "text": "If the GitHub build doesn't update"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Check the mode.** With **Off**, nothing happens until you select **Check for updates**.",
+        "**Check your network.** The update check needs to reach GitHub. On networks that block GitHub, download the installer from the releases page on another connection and run it.",
+        "**Install manually.** Download the latest `Title-Setup` installer from GitHub Releases and run it. The project says this installer isn't code-signed yet, so Windows SmartScreen may warn the first time you run it. Choose **More info**, then **Run anyway**. The Microsoft Store version avoids that warning."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "FAQ"
+    },
+    {
+      "type": "heading3",
+      "text": "Does Title update itself without asking?"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the GitHub build's default **Automatic** mode, yes: it downloads in the background and installs when you quit. Choose **Notify me** to approve each update, or **Off** to stop automatic checks."
+    },
+    {
+      "type": "heading3",
+      "text": "Does the update check send my clipboard data anywhere?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. The check asks GitHub for the latest release. Title has no telemetry, and your clipboard history stays on your PC."
+    },
+    {
+      "type": "heading3",
+      "text": "Why is there no Updates section in my Settings?"
+    },
+    {
+      "type": "paragraph",
+      "text": "You're using the Microsoft Store build, which is updated by the Store."
+    },
+    {
+      "type": "heading",
+      "text": "Related reading"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Title: GitHub Installer or Microsoft Store Version?](/blog/title-github-vs-microsoft-store)",
+        "[How to Install Title on Windows 10 and 11](/blog/how-to-install-title-on-windows-10-and-11)",
+        "[Title Changelog: What's New and Where to Find It](/blog/how-to-read-title-s-in-app-changelog)",
+        "[Is Title Safe? Privacy, Network and Storage Explained](/blog/is-title-safe)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[electron-updater (electron-builder on GitHub)](https://github.com/electron-userland/electron-builder/tree/master/packages/electron-updater) \u2014 the update library the GitHub build uses.",
+        "[Title releases (GitHub)](https://github.com/webshubham259/Title/releases) \u2014 installers for each version.",
+        "[Get updates for apps and games in Microsoft Store (Microsoft Support)](https://support.microsoft.com/en-us/accounts-billing/get-updates-for-apps-and-games-in-microsoft-store) \u2014 Check for Updates, and automatic Store updates."
+      ]
+    }
+  ],
+  "seoTitle": "How Title Updates: GitHub Build vs Microsoft Store",
+  "seoDescription": "How Title auto-update works: the GitHub build has Automatic, Notify me and Off modes, while the Microsoft Store build is updated by the Store.",
+  "authorSlug": "deepender-yadav",
+  "publishedIso": "2026-07-14",
+  "lastmodIso": "2026-11-21",
+  "prevSlug": "how-to-change-language-and-rtl-layout",
+  "nextSlug": "how-to-uninstall-title-cleanly"
+}

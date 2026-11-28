@@ -1,0 +1,200 @@
+{
+  "id": "516",
+  "slug": "what-is-title-app",
+  "title": "What Is Title? The Windows Clipboard Shelf Explained",
+  "excerpt": "Title (title.app) is a free clipboard shelf for Windows that opens from the screen edge. What it does, what it doesn't, and who it suits.",
+  "description": "What is Title (title.app)? A free clipboard shelf for Windows 10 and 11 that opens from the screen edge. Not Microsoft's retired Drop.",
+  "keywords": "what is Title, what is title.app, Title clipboard, Title windows app, title app",
+  "category": "Title Guides",
+  "cluster": "C3 Clipboard Managers Compared",
+  "coverImage": "/assets/blog-images/what-is-title-app.webp",
+  "image": "/assets/blog-images/what-is-title-app.webp",
+  "imageAlt": "What Is Title? The Windows Clipboard Shelf Explained \u2014 Title Guide",
+  "imageCredit": "Title Desk Collection",
+  "date": "Sep 21, 2026",
+  "updated": "Nov 21, 2026",
+  "readTime": "6 min read",
+  "related": [
+    "how-to-install-title-on-windows-10-and-11",
+    "what-is-a-clipboard-shelf",
+    "what-happened-to-microsoft-title-in-2026",
+    "title-vs-windows-clipboard-history-win-plus-v"
+  ],
+  "author": {
+    "slug": "deepender-yadav",
+    "name": "Shubham Jangra",
+    "role": "Creator & Developer",
+    "bio": "Shubham Jangra created Title and builds and tests it, from the edge-hover shelf to each release. A B.Tech Computer Science Engineering student, Shubham Jangra writes the Title guides, comparisons and developer posts, and checks product details against the app's source code.",
+    "github": "https://github.com/webshubham259",
+    "linkedin": "https://www.linkedin.com/in/webshubham259/",
+    "avatar": "/assets/authors/deepender-yadav.webp"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Title is a free clipboard manager for Windows 10 and 11, published at title.app. It keeps everything you copy (text, links, colour codes, screenshots and files) on a shelf that slides out when your cursor touches the edge of the screen or when you press **Alt+C**. Click a card to paste it, or drag an image or file straight into another app. It isn't Microsoft's Drop, the file-sharing pane Microsoft retired from the Edge browser in August 2026."
+    },
+    {
+      "type": "heading",
+      "text": "What Title does"
+    },
+    {
+      "type": "paragraph",
+      "text": "Title runs in the system tray and records each new copy as a card. The shelf has filter tabs for **All, Text, Links, Images, Files, Colors**, a separate **Emoji** button for the picker, and a search box that finds text, file names, link page titles and notes."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Captures:** text (with its formatting), links, colour codes such as `#1E90FF` or `rgb()` values, images including screenshots, and files or folders copied in File Explorer. Files are stored as references to the originals, not as copies.",
+        "**Pastes:** clicking a card closes the shelf and pastes into the app you were using. The shelf never takes focus away from that app.",
+        "**Drags out:** images and files can be dragged into Explorer, chat apps, editors or upload boxes. Text, link, colour and code cards are click-to-paste only.",
+        "**Organises:** pin a card, or give it a note of up to 120 characters, so the history limit, auto-delete and the Clear menu leave it alone. Drag images or files onto each other to make a stack of up to 10 that you can drag out together.",
+        "**Keeps history:** up to 250 items by default (100, 250, 500 or 1,000). Pinned and noted cards count toward that limit but are never removed by it. History is kept across restarts unless you turn on **Clear unpinned on restart**, which still keeps pinned and noted cards."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The shelf can sit on the left edge (the default), the right edge or the top edge, on whichever monitor you choose. [Title in 10 minutes](/blog/your-first-ten-minutes-with-title) walks through first use."
+    },
+    {
+      "type": "heading",
+      "text": "Privacy and data"
+    },
+    {
+      "type": "paragraph",
+      "text": "Title has no account, no cloud sync and no telemetry. History stays in a folder on your PC, and the history index is encrypted with Windows DPAPI. Images and long text are stored as ordinary files in the same folder."
+    },
+    {
+      "type": "paragraph",
+      "text": "It skips copies that apps mark as excluded from clipboard history, which includes many password managers. **Incognito mode** pauses recording, and an **Auto-delete timer** can purge items after 1 hour, 6 hours, 24 hours or 7 days, but never pinned or noted cards. [Is Title safe?](/blog/is-title-safe) covers the details."
+    },
+    {
+      "type": "heading",
+      "text": "What Title doesn't do"
+    },
+    {
+      "type": "list",
+      "items": [
+        "No sync to phones or other PCs.",
+        "No text expansion, snippets, scripts or macros.",
+        "No screen capture; use Snipping Tool or ShareX and let Title keep the result.",
+        "No OCR or search inside images.",
+        "No export or import of history.",
+        "No light theme, and no macOS, Linux or ARM64 build."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Title vs Win+V"
+    },
+    {
+      "type": "paragraph",
+      "text": "Windows already has clipboard history. Press **Windows logo key + V** to open it. It holds 25 items of text, HTML or images up to 4 MB each, doesn't keep copied files, and clears unpinned items on restart."
+    },
+    {
+      "type": "paragraph",
+      "text": "Win+V is enough if you reuse a few snippets of text in one sitting. Title helps when you copy files and screenshots and need them later, or want to drag them into another app instead of pasting. [Title vs Windows clipboard history](/blog/title-vs-windows-clipboard-history-win-plus-v) compares the two in detail. If you mostly type to search through weeks of text, a keyboard-first manager such as Ditto, or the newly revived [ClipX 2.0](/blog/clipx-in-2026-nostalgia-is-not-a-recommendation), may suit you better."
+    },
+    {
+      "type": "heading",
+      "text": "Is Title related to Microsoft Edge?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. Microsoft Edge had a feature called Drop that sent files and notes between your own devices through OneDrive. Microsoft retired it in Edge version 152, released on August 27, 2026. [What happened to Microsoft Title](/blog/what-happened-to-microsoft-title-in-2026) explains where your files went."
+    },
+    {
+      "type": "paragraph",
+      "text": "Title (title.app) is an independent app that was never part of the browser. It works on one PC and doesn't send anything to other devices. The Microsoft Store version is distributed by Microsoft, but not made by it."
+    },
+    {
+      "type": "heading",
+      "text": "Who makes it and where to get it"
+    },
+    {
+      "type": "paragraph",
+      "text": "Title is made by Shubham Jangra and released under the free. It's in public beta; the current version is 0.1.0, released October 30, 2026."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Website: [title.app](http://localhost:3000)",
+        "Microsoft Store: [Title, ID 9P3JMHN9M4NR](https://apps.microsoft.com/detail/9P3JMHN9M4NR)",
+        "Source code and installer: [the Title repository on GitHub](https://github.com/webshubham259/Title)"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The two builds have the same features. [GitHub installer or Microsoft Store](/blog/title-github-vs-microsoft-store) explains how they differ in updates. To get started, see [how to install Title on Windows 10 and 11](/blog/how-to-install-title-on-windows-10-and-11)."
+    },
+    {
+      "type": "heading",
+      "text": "FAQ"
+    },
+    {
+      "type": "heading3",
+      "text": "Is Title free?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes. It's free and free, with no paid tier. The project accepts optional donations."
+    },
+    {
+      "type": "heading3",
+      "text": "Does Title work on Mac or Linux?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. It runs only on Windows 10 and Windows 11, x64."
+    },
+    {
+      "type": "heading3",
+      "text": "Can I change the Alt+C shortcut or turn off hover?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes. Both are in Settings \u2192 Behaviour \u2192 Shortcuts & Hover: record a new **Global Toggle Shortcut**, or switch off **Hover Activation** so the shelf opens only with the shortcut. [Changing the toggle hotkey](/blog/how-to-change-the-title-toggle-hotkey) has the steps."
+    },
+    {
+      "type": "heading3",
+      "text": "What languages does it support?"
+    },
+    {
+      "type": "paragraph",
+      "text": "31 interface languages, including right-to-left layouts for Arabic, Persian and Hebrew."
+    },
+    {
+      "type": "heading",
+      "text": "Related reading"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[How to Install Title on Windows 10 and 11](/blog/how-to-install-title-on-windows-10-and-11)",
+        "[What Is a Clipboard Shelf? Shelf vs Clipboard Manager](/blog/what-is-a-clipboard-shelf)",
+        "[What Happened to Microsoft Title in 2026?](/blog/what-happened-to-microsoft-title-in-2026)",
+        "[Win+V Alternative That Keeps Files: Title vs Win+V](/blog/title-vs-windows-clipboard-history-win-plus-v)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Title on GitHub](https://github.com/webshubham259/Title) \u2014 licence, platforms, beta status.",
+        "[Title (Microsoft Store)](https://apps.microsoft.com/detail/9P3JMHN9M4NR) \u2014 Store listing.",
+        "[Using the clipboard (Microsoft Support)](https://support.microsoft.com/en-us/windows/apps/using-the-clipboard) \u2014 Win+V limits and behaviour.",
+        "[Microsoft Edge release notes for Stable Channel (Microsoft Learn)](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel) \u2014 \"Drop is retired\" in Edge 152."
+      ]
+    }
+  ],
+  "seoTitle": "What Is Title? The Windows Clipboard Shelf Explained",
+  "seoDescription": "What is Title (title.app)? A free clipboard shelf for Windows 10 and 11 that opens from the screen edge. Not Microsoft's retired Drop.",
+  "authorSlug": "deepender-yadav",
+  "publishedIso": "2026-09-21",
+  "lastmodIso": "2026-11-21",
+  "prevSlug": null,
+  "nextSlug": "title-0-3-1-emoji-picker"
+}

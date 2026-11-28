@@ -1,0 +1,205 @@
+{
+  "id": "363",
+  "slug": "left-edge-vs-right-edge-handedness-and-taskbars",
+  "title": "Left, Right or Top: Where to Put the Title Shelf",
+  "excerpt": "How to choose Title's Left, Right or Top edge, including multiple monitors, portrait screens and taskbars, and the settings that stop accidental opens.",
+  "description": "Should a clipboard shelf go on the left or right edge? How to pick Title's left, right or top edge for your monitors, taskbar and portrait screens.",
+  "keywords": "clipboard left or right edge, Title edge placement, Title top edge, clipboard shelf portrait monitor, which side clipboard shelf",
+  "category": "Title Guides",
+  "cluster": "C11 Multi-Monitor, Gaming & Performance",
+  "coverImage": "/assets/blog-images/left-edge-vs-right-edge-handedness-and-taskbars.webp",
+  "image": "/assets/blog-images/left-edge-vs-right-edge-handedness-and-taskbars.webp",
+  "imageAlt": "Left, Right or Top: Where to Put the Title Shelf \u2014 Title Guide",
+  "imageCredit": "Title Desk Collection",
+  "date": "Aug 21, 2026",
+  "updated": "Nov 21, 2026",
+  "readTime": "6 min read",
+  "related": [
+    "how-to-pick-which-monitor-title-uses",
+    "how-to-tune-hover-sensitivity-in-title",
+    "taskbar-auto-hide-versus-edge-hover-zones"
+  ],
+  "author": {
+    "slug": "deepender-yadav",
+    "name": "Shubham Jangra",
+    "role": "Creator & Developer",
+    "bio": "Shubham Jangra created Title and builds and tests it, from the edge-hover shelf to each release. A B.Tech Computer Science Engineering student, Shubham Jangra writes the Title guides, comparisons and developer posts, and checks product details against the app's source code.",
+    "github": "https://github.com/webshubham259",
+    "linkedin": "https://www.linkedin.com/in/webshubham259/",
+    "avatar": "/assets/authors/deepender-yadav.webp"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Put the Title shelf on an edge where the pointer stops and nothing else competes for it. On a single Windows 11 screen, the default **Left** setting works for most people; switch to **Right** if your attention and pointer live on the right side of the screen, or to **Top** if you prefer a horizontal dock. On multiple monitors, choose an outer edge rather than one shared with another screen. You change it in Settings > Position > **Edge Placement**, or from the tray menu under **Stick to**."
+    },
+    {
+      "type": "heading",
+      "text": "The three edges compared"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Edge Placement",
+        "What you get",
+        "Watch out for"
+      ],
+      "rows": [
+        [
+          "**Left** (default)",
+          "A vertical shelf on the left side",
+          "On multiple monitors, the left edge of a right-hand screen is shared with its neighbour"
+        ],
+        [
+          "**Right**",
+          "A vertical shelf on the right side",
+          "Maximised windows put their scrollbars against the right edge, so reaching for a scrollbar can open the shelf"
+        ],
+        [
+          "**Top**",
+          "A horizontal dock along the top",
+          "Maximised windows put tabs and title bars at the top; the trigger covers only part of the edge, which helps"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "There's no bottom edge. On side edges, the shelf opens when the pointer rests in a thin strip at the very edge for 40 ms, plus any **Open Delay** you set in Settings > Behaviour (the default is Instant). On the top edge, the trigger is a strip 275, 400 or 575 px long, depending on **Hover area size**."
+    },
+    {
+      "type": "heading",
+      "text": "Does handedness matter?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Less than you might expect. The pointer travels the same way across the screen whichever hand holds the mouse, so pick the edge nearest to where you work, not the side your mouse sits on. If you mostly work in the left half of a wide screen, the left edge is the shorter trip; if your browser or editor sits on the right, the right edge may suit you better. On an ultrawide monitor the distance matters even more; [clipboard options for an ultrawide monitor](/blog/ultrawide-screens-and-modal-clipboard-popups) compares Win+V with an edge-docked shelf. Try one edge for a day before switching."
+    },
+    {
+      "type": "heading",
+      "text": "The taskbar"
+    },
+    {
+      "type": "paragraph",
+      "text": "On Windows 11 the taskbar always sits at the bottom of the screen, so it never shares an edge with Title, auto-hidden or not. On Windows 10, where the taskbar can be moved to the left, right or top, choose an edge the taskbar doesn't use. [Auto-hide taskbar vs edge-hover apps](/blog/taskbar-auto-hide-versus-edge-hover-zones) explains the conflict in more detail."
+    },
+    {
+      "type": "heading",
+      "text": "Multiple monitors"
+    },
+    {
+      "type": "paragraph",
+      "text": "The shelf attaches to one display, chosen under Settings > Position > **Display Screen** (the primary display by default). Pick an edge of that display where the pointer stops:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Outer edges** are best. The pointer can't go further, so you can push it against the edge without aiming.",
+        "**Shared edges**, where two monitors meet, let the pointer pass straight through to the next screen. Title does not promise that a shared edge stays quiet, so an outer edge is still the safer choice."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "For example, with two monitors side by side and the shelf on the left monitor, its left edge is an outer edge and its right edge is shared. [How to pick which monitor Title uses](/blog/how-to-pick-which-monitor-title-uses) covers choosing the display, and [using a clipboard manager on multiple monitors](/blog/clipboard-tools-on-multi-monitor-windows-setups) covers layouts more generally."
+    },
+    {
+      "type": "heading",
+      "text": "Portrait (rotated) monitors"
+    },
+    {
+      "type": "paragraph",
+      "text": "On a monitor rotated to portrait, the left and right edges become the long edges. Title sizes its side hover zone (**Hover area size**) and the shelf itself (**Panel height**) as fractions of the screen height, so both cover more pixels on a tall screen. If that causes accidental opens:"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Keep **Hover area size** at **Small** (the default), so the zone covers less of the edge.",
+        "Raise **Open Delay** (Settings > Behaviour > Shortcuts & Hover) so the shelf waits longer at the edge before it opens. The default is Instant.",
+        "Use **Vertical Position** to move the shelf, and **Edge trigger position** (Top, Center or Bottom) to place the trigger strip, away from where your pointer usually travels.",
+        "Consider **Top**: on a portrait screen the top edge is the short one, and the top dock's trigger covers only part of it."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "If the shelf ends up on a different monitor after you rotate a screen, select the right one again under **Display Screen**."
+    },
+    {
+      "type": "heading",
+      "text": "How to change the edge"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Right-click the Title icon in the system tray and select **Settings**.",
+        "Open the **Position** tab.",
+        "Under **Edge Placement**, choose **Left**, **Top** or **Right**."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The tray menu's **Stick to** submenu does the same thing without opening Settings. Then fine-tune on the same tab. On side edges, **Vertical Position** and **Edge trigger position** are available. On any edge, **Hover area size**, **Edge trigger thickness** and **Edge location hint** are available; the hint lights a subtle beacon on the edge when you touch it away from the trigger, and it is off by default. [Tuning hover sensitivity in Title](/blog/how-to-tune-hover-sensitivity-in-title) explains each one, and [moving the shelf to the right edge](/blog/how-to-move-the-title-shelf-to-the-right-edge) walks through the switch step by step."
+    },
+    {
+      "type": "paragraph",
+      "text": "If no edge suits your setup, turn **Hover Activation** off in Settings > Behaviour and open the shelf with its shortcut (**Alt+C** by default) instead."
+    },
+    {
+      "type": "heading",
+      "text": "FAQ"
+    },
+    {
+      "type": "heading3",
+      "text": "What is Title's default edge?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The left edge of the primary display."
+    },
+    {
+      "type": "heading3",
+      "text": "Can Title sit on the bottom edge?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. The options are Left, Right and Top."
+    },
+    {
+      "type": "heading3",
+      "text": "Is there a setting for hover delay?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes. **Open Delay** (Settings > Behaviour > Shortcuts & Hover) adds 0 to 1000 ms, in 50 ms steps, before hovering opens the shelf. It starts at Instant. The shortcut and the tray open the shelf at once, and the built-in 40 ms dwell is fixed."
+    },
+    {
+      "type": "heading",
+      "text": "Related reading"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[How to Move Title to the Right or Top Edge](/blog/how-to-move-the-title-shelf-to-the-right-edge)",
+        "[How to Pick Which Monitor Title Uses](/blog/how-to-pick-which-monitor-title-uses)",
+        "[How to Tune Hover Sensitivity in Title](/blog/how-to-tune-hover-sensitivity-in-title)",
+        "[Title Settings Explained: Behaviour, Position, Appearance](/blog/title-settings-map-behaviour-position-appearance)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Customize the taskbar in Windows (Microsoft Support)](https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows) \u2014 the Windows 11 taskbar sits at the bottom of the screen; Windows 10's taskbar location options.",
+        "[Title source code (GitHub)](https://github.com/webshubham259/Title) \u2014 edge placement options, hover trigger behaviour and multi-monitor handling."
+      ]
+    }
+  ],
+  "seoTitle": "Left, Right or Top: Where to Put the Title Shelf",
+  "seoDescription": "Should a clipboard shelf go on the left or right edge? How to pick Title's left, right or top edge for your monitors, taskbar and portrait screens.",
+  "authorSlug": "deepender-yadav",
+  "publishedIso": "2026-08-21",
+  "lastmodIso": "2026-11-21",
+  "prevSlug": "measuring-clipboard-app-idle-cost-yourself",
+  "nextSlug": "reduce-motion-settings-and-spring-uis"
+}

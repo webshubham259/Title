@@ -1,0 +1,221 @@
+{
+  "id": "467",
+  "slug": "how-to-read-title-s-in-app-changelog",
+  "title": "Title Changelog: What's New and Where to Find It",
+  "excerpt": "Where Title's release notes live, how the What's New button in Settings works, what changed in recent versions, and how to check which version you have.",
+  "description": "Find Title's changelog: the What's New button in Settings opens the release notes in your browser. See recent changes and check which version you run.",
+  "keywords": "Title what's new, Title changelog, Title release notes, Title version, Title latest version",
+  "category": "Title Guides",
+  "cluster": "C14 Title How-To",
+  "coverImage": "/assets/blog-images/how-to-read-title-s-in-app-changelog.webp",
+  "image": "/assets/blog-images/how-to-read-title-s-in-app-changelog.webp",
+  "imageAlt": "Title Changelog: What's New and Where to Find It \u2014 Title Guide",
+  "imageCredit": "Title Desk Collection",
+  "date": "Aug 21, 2026",
+  "updated": "Nov 21, 2026",
+  "readTime": "6 min read",
+  "related": [
+    "how-title-updates-on-github-builds",
+    "title-settings-map-behaviour-position-appearance",
+    "how-to-report-a-bug-in-title"
+  ],
+  "author": {
+    "slug": "deepender-yadav",
+    "name": "Shubham Jangra",
+    "role": "Creator & Developer",
+    "bio": "Shubham Jangra created Title and builds and tests it, from the edge-hover shelf to each release. A B.Tech Computer Science Engineering student, Shubham Jangra writes the Title guides, comparisons and developer posts, and checks product details against the app's source code.",
+    "github": "https://github.com/webshubham259",
+    "linkedin": "https://www.linkedin.com/in/webshubham259/",
+    "avatar": "/assets/authors/deepender-yadav.webp"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Title's release notes are published on the [Title changelog page](/changelog) and on the project's GitHub Releases page. Inside the app, the **What's New** button (the (i) icon in the Settings header) opens that changelog in your default browser; Title doesn't download or display release notes itself. The latest version is 0.1.0, released on October 30, 2026."
+    },
+    {
+      "type": "heading",
+      "text": "How to open What's New from Title"
+    },
+    {
+      "type": "ordered_list",
+      "items": [
+        "Right-click the Title icon in the system tray and select **Settings**.",
+        "Scroll to the **Community & Support** section at the bottom of any tab (Behaviour, Position or Appearance).",
+        "Find the **ABOUT Title** card just below it. Its title shows your version number, such as **Title 0.1.0**.",
+        "Select **What's New**, the (i) button in the Settings header. The changelog opens at title.app/changelog in your default browser."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The version number on the About card is the quickest way to see which release you have installed. Both Settings layouts, side edge and top dock, end with the same two cards. [Title's settings, tab by tab](/blog/title-settings-map-behaviour-position-appearance) shows where everything else sits."
+    },
+    {
+      "type": "heading",
+      "text": "Where the release notes are published"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Where",
+        "What you get"
+      ],
+      "rows": [
+        [
+          "[title.app/changelog](/changelog)",
+          "Every version with its date, a summary, and highlights labelled New, Improved, Fixed or Changed"
+        ],
+        [
+          "[GitHub Releases](https://github.com/webshubham259/Title/releases)",
+          "Each tagged release with its installer file, such as `Title-Setup-0.1.0.exe`"
+        ],
+        [
+          "[Microsoft Store listing](https://apps.microsoft.com/detail/9P3JMHN9M4NR)",
+          "The Store build, which the Store keeps up to date"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The changelog page is the easiest to read. The GitHub page is where the installer for each version is published, and it's the source the GitHub build's updater checks."
+    },
+    {
+      "type": "heading",
+      "text": "What changed in recent versions"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Version",
+        "Date",
+        "Main changes"
+      ],
+      "rows": [
+        [
+          "0.1.0",
+          "Oct 30, 2026",
+          "Notes on cards, smarter search, a right-click menu on every card, an Open Delay setting for hover, and a welcome tour you can replay from the tray"
+        ],
+        [
+          "0.3.2",
+          "Sep 26, 2026",
+          "Top-edge dock, in-shelf search, a Colors filter tab, and three update modes (Automatic, Notify me, Off)"
+        ],
+        [
+          "0.3.1",
+          "Sep 8, 2026",
+          "Emoji picker tab, complete translations for 31 languages, fixes for duplicate captures and launch at login"
+        ],
+        [
+          "0.3.0",
+          "Aug 27, 2026",
+          "Better edge detection across multiple monitors, original file and image names kept when you drag items out"
+        ],
+        [
+          "0.2.9",
+          "Aug 21, 2026",
+          "A configurable Global Toggle Shortcut and time-based clearing (last hour, 6 hours, 24 hours)"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Most of these features have their own guide: [searching your history](/blog/how-to-search-clipboard-history-in-title), [the filter tabs](/blog/how-to-filter-text-links-images-and-files), [the emoji picker](/blog/title-0-3-1-emoji-picker) and [changing the toggle hotkey](/blog/how-to-change-the-title-toggle-hotkey)."
+    },
+    {
+      "type": "paragraph",
+      "text": "The changelog has no entries for versions 0.2.3, 0.2.4, 0.2.8 or 0.3.3 to 0.3.9, so if you're looking for those numbers, there's nothing missing from the page."
+    },
+    {
+      "type": "heading",
+      "text": "How to update after reading the changelog"
+    },
+    {
+      "type": "paragraph",
+      "text": "What you do next depends on where you installed Title."
+    },
+    {
+      "type": "paragraph",
+      "text": "**GitHub installer.** The **Automatic updates** setting on the Behaviour tab has three modes. **Automatic** (the default) checks a few seconds after launch, downloads in the background and installs when you quit. **Notify me** shows an **Title v\u2026 is available!** card with **Update** and **Skip** buttons. **Off** never checks on its own, but the **Check for updates** button still works. [How Title updates on GitHub builds](/blog/how-title-updates-on-github-builds) covers each mode."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Microsoft Store.** The Store build has no in-app updater, so Settings has no **Updates** group at all, in either layout. New versions arrive through the Microsoft Store. If you're deciding between the two, see [GitHub installer or Microsoft Store](/blog/title-github-vs-microsoft-store)."
+    },
+    {
+      "type": "heading",
+      "text": "Does reading the changelog send anything from Title?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. What's New is an ordinary link that opens in your browser, the same as any web page. Title's own code contacts GitHub only in the GitHub build, to check for and download updates, and fetches a web image only when you drag one onto the shelf. With updates set to **Off**, or in the Store build, Title makes no automatic network requests."
+    },
+    {
+      "type": "heading",
+      "text": "FAQ"
+    },
+    {
+      "type": "heading3",
+      "text": "Is there a changelog inside the Title app?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not as a separate screen. Settings shows your version number on the About card, and its (i) What's New button opens the web changelog."
+    },
+    {
+      "type": "heading3",
+      "text": "What is the latest version of Title?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Version 0.1.0, released on October 30, 2026. The [changelog](/changelog) marks the newest release as the latest."
+    },
+    {
+      "type": "heading3",
+      "text": "Where can I download an older version?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each version's installer is attached to its release on the [GitHub Releases page](https://github.com/webshubham259/Title/releases)."
+    },
+    {
+      "type": "heading3",
+      "text": "I found a bug in a new release. Where do I report it?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use **Submit Feedback** in Settings or open an issue on GitHub. [How to report a bug in Title](/blog/how-to-report-a-bug-in-title) lists the details to include."
+    },
+    {
+      "type": "heading",
+      "text": "Related reading"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[How Title Updates: GitHub Build vs Microsoft Store](/blog/how-title-updates-on-github-builds)",
+        "[Title: GitHub Installer or Microsoft Store Version?](/blog/title-github-vs-microsoft-store)",
+        "[How to Install Title on Windows 10 and 11](/blog/how-to-install-title-on-windows-10-and-11)",
+        "[Is Title Safe? Privacy, Network and Storage Explained](/blog/is-title-safe)"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sources"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Title releases (GitHub)](https://github.com/webshubham259/Title/releases) \u2014 release tags and installer files.",
+        "[Title (Microsoft Store)](https://apps.microsoft.com/detail/9P3JMHN9M4NR) \u2014 the Store build."
+      ]
+    }
+  ],
+  "seoTitle": "Title Changelog: What's New and Where to Find It",
+  "seoDescription": "Find Title's changelog: the What's New button in Settings opens the release notes in your browser. See recent changes and check which version you run.",
+  "authorSlug": "deepender-yadav",
+  "publishedIso": "2026-08-21",
+  "lastmodIso": "2026-11-21",
+  "prevSlug": "title-settings-map-behaviour-position-appearance",
+  "nextSlug": "how-to-report-a-bug-in-title"
+}
