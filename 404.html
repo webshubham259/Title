@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="only light" />
+    <meta name="darkreader-lock" />
+    <meta name="supported-color-schemes" content="light" />
+
+    <title>Title — Free Windows Clipboard Shelf</title>
+    <meta name="title" content="Title — Free Windows Clipboard Shelf" />
+    <meta name="description" content="Title is a free clipboard shelf for Windows. Move to the screen edge, find everything you copied, and paste or drag it into any app." />
+    <meta name="author" content="Shubham Jangra" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="theme-color" content="#09090b" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Title" />
+    <meta property="og:url" content="https://github.com/webshubham259/Title" />
+    <meta property="og:title" content="Title — Free Windows Clipboard Shelf" />
+    <meta property="og:description" content="Everything you copy, ready to paste or drag into any app." />
+    <meta property="og:image" content="/Title/og-image.webp" />
+
+    <link rel="icon" type="image/png" sizes="48x48" href="/Title/favicon-48x48.png" />
+    <link rel="icon" type="image/svg+xml" href="/Title/favicon.svg" sizes="any" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/Title/icon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/Title/icon-512x512.png" />
+    <link rel="apple-touch-icon" href="/Title/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Great+Vibes&family=Pacifico&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Priority hero props -->
+    <link rel="preload" as="image" href="/Title/assets/desk-layers/artisan-cup.webp" type="image/webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="/Title/assets/desk-layers/luxury-notebook.webp" type="image/webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="/Title/assets/desk-layers/plant1.webp" type="image/webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="/Title/assets/desk-layers/retro-keyboard.webp" type="image/webp" fetchpriority="high" />
+
+    <script type="module" crossorigin src="/Title/assets/index-CXtOaET-.js"></script>
+    <link rel="modulepreload" crossorigin href="/Title/assets/ui-vendor-BsScMIXl.js">
+    <link rel="modulepreload" crossorigin href="/Title/assets/motion-vendor-BHndBnwP.js">
+    <link rel="modulepreload" crossorigin href="/Title/assets/react-vendor-D4ISbhvP.js">
+    <link rel="stylesheet" crossorigin href="/Title/assets/index-BbQNmHlH.css">
+
+    <!-- Source Protection: Block Inspect, View-Source, and DevTools shortcuts -->
+    <script>
+      (function() {
+        document.addEventListener('contextmenu', function(e) {
+          e.preventDefault();
+          return false;
+        }, { capture: true });
+
+        document.addEventListener('keydown', function(e) {
+          // F12
+          if (e.key === 'F12' || e.keyCode === 123) {
+            e.preventDefault();
+            e.stopPropagation();
+            return false;
+          }
+          // Ctrl+U / Cmd+U (View Source)
+          if ((e.ctrlKey || e.metaKey) && (e.key === 'u' || e.key === 'U' || e.keyCode === 85)) {
+            e.preventDefault();
+            e.stopPropagation();
+            return false;
+          }
+          // Ctrl+Shift+I / J / C (DevTools & Console)
+          if ((e.ctrlKey || e.metaKey) && e.shiftKey && (
+            e.key === 'I' || e.key === 'i' || e.keyCode === 73 ||
+            e.key === 'J' || e.key === 'j' || e.keyCode === 74 ||
+            e.key === 'C' || e.key === 'c' || e.keyCode === 67
+          )) {
+            e.preventDefault();
+            e.stopPropagation();
+            return false;
+          }
+          // Ctrl+S (Save Page)
+          if ((e.ctrlKey || e.metaKey) && (e.key === 's' || e.key === 'S' || e.keyCode === 83)) {
+            e.preventDefault();
+            e.stopPropagation();
+            return false;
+          }
+        }, { capture: true });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
