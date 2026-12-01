@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  # The vintage desk UI is an already-built bundle. Preserve it instead of
+  # asking Vite to rebuild it from the removed source tree.
+  command = "rm -rf dist && mkdir -p dist && cp -R public/. dist/ && cp index.html 404.html apple-touch-icon.png favicon-48x48.png favicon.svg icon-192x192.png icon-512x512.png og-image.webp site-backdrop.webp title-icon-cream.png title-icon.png dist/ && find dist -type f \\( -name '*.html' -o -name '*.js' -o -name '*.css' \\) -exec sed -i 's|/Title/|/|g' {} +"
+  publish = "dist"
