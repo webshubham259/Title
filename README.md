@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/Download-Title--Setup--0.1.0.exe-8C5E14?style=for-the-badge&logo=windows&logoColor=white" alt="Download Title" />
   </a>
   &nbsp;
-  <a href="https://titleapp.co">
+  <a href="titlex.netlify.app/">
     <img src="https://img.shields.io/badge/Visit-Website-2E241E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website" />
   </a>
 
@@ -24,7 +24,7 @@
 
 ## 🖥️ Website Preview
 
-The official home of Title at [titleapp.co](https://titleapp.co), crafted with a warm vintage desk aesthetic:
+The official home of Title at [titlex.netlify.app](https://titlex.netlify.app/), crafted with a warm vintage desk aesthetic:
 
 <div align="center">
   <img src="assets/readme/website-preview.png" width="100%" alt="Title Official Website" />
@@ -168,5 +168,5 @@ Title handles everything you copy, so it is engineered from the ground up to kee
 ---
 
 <div align="center">
-  <sub>Title &bull; Free Windows Clipboard Shelf &bull; <a href="https://titleapp.co">titleapp.co</a></sub>
+  <sub>Title &bull; Free Windows Clipboard Shelf &bull; <a href="titlex.netlify.app/">Title</a></sub>
 </div>
